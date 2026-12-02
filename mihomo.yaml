@@ -1,33 +1,26 @@
 proxies:
-  - name: 🇰🇷KR_1|1.7MB/s
+  - cipher: aes-256-gcm
+    name: 🇮🇹IT_1|1.0MB/s
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 202.50.253.99
+    type: ss
+    udp: true
+  - cipher: 2022-blake3-aes-128-gcm
+    name: 🇺🇸US_1|3.6MB/s
+    password: 1/XJ4FuKp5cmPrP+LDvGUQ==:eTX0Gm4urgfkyrATLduUHg==
+    port: 44326
+    server: 68.164.50.198
+    type: ss
+    udp: true
+  - name: 🇰🇷KR_1|2.5MB/s
+    password: ""
     port: 1080
-    server: 59.11.209.162
+    server: 183.106.215.208
     skip-cert-verify: true
     type: socks5
+    username: ""
     udp: true
-  - name: 🇨🇿CZ_1|1.1MB/s
-    port: 443
-    server: 185.216.35.66
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-    x-toolall-mihomo: true
-  - client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    name: 🇮🇹IT_1|1.0MB/s
-    port: 8443
-    reality-opts:
-      public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
-      short-id: "c41e35299956dfb4"
-    server: 217.60.57.76
-    skip-cert-verify: false
-    tls: true
-    type: vless
-    udp: true
-    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-    network: tcp
-    servername: glyphs.larchstatic.com
 proxy-groups:
   - name: 🚀 节点选择
     type: select
