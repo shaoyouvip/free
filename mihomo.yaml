@@ -1,60 +1,33 @@
 proxies:
-  - client-fingerprint: firefox
-    grpc-opts:
-      grpc-mode: gun
-      grpc-service-name: 9de69a52a650
-    name: 🇵🇱PL_1|1.1MB/s
-    network: grpc
-    port: 443
-    reality-opts:
-      public-key: IbrCHP5QoxtZUsiQ52wbZ2HRJqDLD5WErUHSFzCNWAQ
-      short-id: "761e084bfa7e0c78"
-    server: 153.56.231.249
-    tls: true
-    type: vless
+  - alpn:
+      - h3
+    auth-str: dongtaiwang.com
+    down: "55"
+    name: 🇺🇸US_1|1.3MB/s
+    password: dongtaiwang.com
+    port: 11008
+    server: 38.6.222.131
+    servername: bing.com
+    skip-cert-verify: true
+    sni: bing.com
+    type: hysteria
+    up: "11"
     udp: true
-    uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
-    servername: b1fca7g.pl11.hopnode.icu
-  - client-fingerprint: chrome
-    encryption: none
-    flow: xtls-rprx-vision
-    name: 🇲🇾MY_1|4.3MB/s
-    network: tcp
-    port: 50022
-    reality-opts:
-      public-key: o6_4HHC06qJ9MF1Yzion8DfUR61ssZHD1OfQ0vIfPGs
-      short-id: "0e27c135"
-    server: my-kajang-01.822997.xyz
-    tls: true
-    type: vless
-    udp: true
-    uuid: 31860780-52e5-4778-883f-899b6a478a0e
-    xudp: true
-    packet-encoding: xudp
-    servername: apple.com
-  - client-fingerprint: chrome
-    flow: xtls-rprx-vision
-    name: 🇲🇾MY_2|4.5MB/s
-    network: raw
-    port: 50022
-    reality-opts:
-      public-key: o6_4HHC06qJ9MF1Yzion8DfUR61ssZHD1OfQ0vIfPGs
-      short-id: "0e27c135"
-    server: my-kajang-01.822997.xyz
-    tls: true
-    type: vless
-    udp: true
-    uuid: 31860780-52e5-4778-883f-899b6a478a0e
-    xudp: true
-    packet-encoding: xudp
-    servername: apple.com
-  - name: 🇩🇪DE_1|1.0MB/s
+  - name: 🇩🇪DE_1|2.8MB/s
     port: 443
     server: 172.64.69.89
     skip-cert-verify: true
     tls: true
     type: http
     udp: true
+  - name: 🇨🇿CZ_1|1.4MB/s
+    port: 443
+    server: 185.216.35.66
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+    x-toolall-mihomo: true
 proxy-groups:
   - name: 🚀 节点选择
     type: select
