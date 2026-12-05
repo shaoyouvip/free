@@ -1,78 +1,55 @@
 proxies:
-    - cipher: aes-256-gcm
-      name: "\U0001F1EE\U0001F1F9IT_1|1.6MB/s"
-      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-      port: "19999"
-      server: 202.50.253.63
-      type: ss
-      udp: true
-    - alterId: 1
-      cipher: auto
-      name: "\U0001F1EF\U0001F1F5JP_1|4.6MB/s"
-      network: tcp
-      port: "21583"
-      server: 8zgztjh-g03.jp03-j7-vm0.entry.fr0528.art
-      servername: 8zgztjh-g03.jp03-j7-vm0.entry.fr0528.art
-      skip-cert-verify: false
+    - client-fingerprint: firefox
+      grpc-opts:
+        grpc-mode: gun
+        grpc-service-name: 9de69a52a650
+      name: "\U0001F1F5\U0001F1F1PL_1|1.1MB/s"
+      network: grpc
+      port: 443
+      reality-opts:
+        public-key: IbrCHP5QoxtZUsiQ52wbZ2HRJqDLD5WErUHSFzCNWAQ
+        short-id: 761e084bfa7e0c78
+      server: 153.56.231.249
+      servername: b1fca7g.pl11.hopnode.icu
       tls: true
-      type: vmess
+      type: vless
       udp: true
-      uuid: 9b46460c-cc69-30a9-be58-73ddd1d9dff9
+      uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1F2\U0001F1FEMY_1|4.3MB/s"
+      network: tcp
+      port: "50022"
+      reality-opts:
+        public-key: o6_4HHC06qJ9MF1Yzion8DfUR61ssZHD1OfQ0vIfPGs
+        short-id: 0e27c135
+      server: my-kajang-01.822997.xyz
+      servername: apple.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 31860780-52e5-4778-883f-899b6a478a0e
       xudp: true
     - client-fingerprint: chrome
-      name: "\U0001F1ED\U0001F1F0HK_1|1.2MB/s"
-      password: 0324fbc29561
-      port: 443
-      server: 5641sdds.df6h451rh.xin
-      servername: images.ctfassets.net
-      skip-cert-verify: true
-      sni: images.ctfassets.net
+      flow: xtls-rprx-vision
+      name: "\U0001F1F2\U0001F1FEMY_2|4.5MB/s"
+      network: raw
+      port: "50022"
+      reality-opts:
+        public-key: o6_4HHC06qJ9MF1Yzion8DfUR61ssZHD1OfQ0vIfPGs
+        short-id: 0e27c135
+      server: my-kajang-01.822997.xyz
+      servername: apple.com
       tls: true
-      type: anytls
-    - name: "\U0001F1E9\U0001F1EADE_1|1.3MB/s"
+      type: vless
+      udp: true
+      uuid: 31860780-52e5-4778-883f-899b6a478a0e
+      xudp: true
+    - name: "\U0001F1E9\U0001F1EADE_1|1.0MB/s"
       port: 443
       server: 172.64.69.89
       skip-cert-verify: true
       tls: true
       type: http
-      udp: true
-    - name: "\U0001F1E9\U0001F1EADE_2|1.7MB/s"
-      password: None
-      port: 443
-      server: 149.36.50.1
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1F3\U0001F1F1NL_1|1.9MB/s"
-      port: 443
-      server: 149.36.51.129
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-    - client-fingerprint: firefox
-      name: "\U0001F1F8\U0001F1EASE_1|1.1MB/s"
-      port: 443
-      reality-opts:
-        public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-        short-id: 5d790b096b251cd7
-      server: 196.196.148.227
-      servername: 6d0d3ct.se5.h1clayd.shop
-      skip-cert-verify: false
-      sni: 6d0d3ct.se5.h1clayd.shop
-      tls: true
-      type: vless
-      udp: true
-      uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-    - name: "\U0001F1E9\U0001F1EADE_3|3.1MB/s"
-      obfs: salamander
-      obfs-password: 01f5c8f2d10e8cc359a207b56f88295abc59ee0250257b73b4491e6bafaa570c
-      password: mGNjLC25Ma
-      port: 42672
-      server: api.live-weather.cloud
-      servername: api.live-weather.cloud
-      skip-cert-verify: false
-      sni: api.live-weather.cloud
-      type: hysteria2
       udp: true
