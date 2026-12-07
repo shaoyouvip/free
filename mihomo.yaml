@@ -1,67 +1,113 @@
 proxies:
-  - cipher: aes-256-gcm
-    name: 🇮🇹IT_1|1.0MB/s
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    port: 19999
-    server: 202.50.253.63
-    type: ss
-    udp: true
-  - name: 🇺🇸US_1|1.1MB/s
-    password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-    port: 443
-    server: us010.fjolskylduoryggisverndar.com
+  - name: 🇦🇹AT_1|1.1MB/s
+    password: 604e63be-a4bc-45da-a6c0-d7910f304f2f
+    port: 5104
+    server: cc52sqo0e.zf-node.552213.xyz
     skip-cert-verify: true
-    sni: us010.fjolskylduoryggisverndar.com
+    sni: at-ssl.552213.xyz
     type: anytls
     udp: true
-  - alpn:
-      - h2
-    client-fingerprint: chrome
-    encryption: mlkem768x25519plus.native.0rtt.7y4BE0w38Hkqp-CvBHexzNfRG_p_IJuepY96jCHgYhg
-    grpc-opts:
-      grpc-service-name: syncae60ad36af601694e92bafad
-    name: 🇫🇮FI_1|1.0MB/s
-    network: grpc
+  - auth: 7ce0ea0c-34d8-4e4b-b4ed-cac22487e158
+    name: 🇳🇱NL_1|1.2MB/s
+    password: 7ce0ea0c-34d8-4e4b-b4ed-cac22487e158
+    port: 14443
+    server: nl.angelinavpn.com
+    skip-cert-verify: true
+    sni: top8hs.online
+    type: hysteria2
+    udp: true
+  - client-fingerprint: chrome
+    encryption: none
+    flow: xtls-rprx-vision
+    name: 🇩🇪DE_1|1.0MB/s
+    network: tcp
     port: 443
-    server: 5.222.59.141
+    reality-opts:
+      public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
+      short-id: "7a0120ca0e48b68d"
+    server: ger10.starmy.store
     tls: true
     type: vless
     udp: true
-    uuid: 6692a5a0-22b6-403f-b41a-e12eedfc50d6
+    uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
     xudp: true
     packet-encoding: xudp
-    servername: forall.proasist.cl
+    servername: ger10.starmy.store
+  - client-fingerprint: chrome
+    flow: xtls-rprx-vision
+    name: 🇸🇬SG_1|4.3MB/s
+    network: tcp
+    port: 2105
+    reality-opts:
+      public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+      short-id: "c6c33208"
+    server: py0jmoy8e.zf-node.552213.xyz
+    tls: true
+    type: vless
+    udp: true
+    uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+    xudp: true
+    packet-encoding: xudp
+    servername: makona.is
+  - client-fingerprint: chrome
+    flow: xtls-rprx-vision
+    name: 🇰🇷KR_1|4.3MB/s
+    network: tcp
+    port: 20105
+    reality-opts:
+      public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+      short-id: "c6c33208"
+    server: rwrs76xye.zf-node.552213.xyz
+    tls: true
+    type: vless
+    udp: true
+    uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+    xudp: true
+    packet-encoding: xudp
+    servername: makona.is
   - client-fingerprint: firefox
     grpc-opts:
-      grpc-service-name: c93d46252fef
-    name: 🇵🇱PL_1|1013KB/s
+      grpc-service-name: grpc
+    name: 🇳🇱NL_2|1.4MB/s
     network: grpc
     port: 443
     reality-opts:
-      public-key: k-gJmF2YZMvHT0BEhPwFwfggKar4SVwmven3j6PthEo
-      short-id: "5a315c38f545398e"
-    server: 4f008dg.pl9.nodegate.club
-    skip-cert-verify: false
+      public-key: bjwQx4aCvT8GP033WBFfZbjoABl4mTi5J9hIZS9lV0I
+      short-id: "3275d5c8bbc36d9a"
+    server: 177.3.219.101
     tls: true
     type: vless
     udp: true
-    uuid: 3f726ef3-1385-4715-9ca8-f3513c687240
-    servername: 4f008dg.pl9.nodegate.club
-  - name: 🇹🇭TH_1|1.3MB/s
-    password: YlRoWvE0dL_cUqS94wPeKnA4
-    port: 62000
-    server: 87.84.49.140
-    skip-cert-verify: true
-    type: socks5
-    username: ks878449260d
+    uuid: 400a9bd2-6399-46c6-9f53-8cb8ffb2ba81
+    xudp: true
+    packet-encoding: xudp
+    servername: 177-3-219-101.sslip.io
+  - client-fingerprint: chrome
+    encryption: none
+    grpc-opts:
+      grpc-service-name: grpc
+    name: 🇳🇱NL_3|1.6MB/s
+    network: grpc
+    port: 443
+    reality-opts:
+      public-key: QVq6xjHAVdgdRojPFArpW13c1wnAm_GevlFzZPXCuz8
+      short-id: "f3893dce87b95694"
+    server: 31.59.169.173
+    tls: true
+    type: vless
     udp: true
-  - name: 🇹🇭TH_2|1.2MB/s
-    password: YlRoWvE0dL_cUqS94wPeKnA4
-    port: 62000
-    server: 87.84.49.245
+    uuid: 400a9bd2-6399-46c6-9f53-8cb8ffb2ba81
+    xudp: true
+    packet-encoding: xudp
+    servername: 31-59-169-173.sslip.io
+  - name: 🇩🇪DE_2|1.6MB/s
+    password: ""
+    port: 443
+    server: 63.180.250.201
     skip-cert-verify: true
-    type: socks5
-    username: ks878449260d
+    tls: true
+    type: http
+    username: ""
     udp: true
 proxy-groups:
   - name: 🚀 节点选择
