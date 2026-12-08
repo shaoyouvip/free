@@ -1,54 +1,57 @@
 proxies:
-  - name: 🇷🇴RO_1|1.6MB/s
+  - auth: 9f1c560b-441f-40a4-a5fd-14b81b53838e
+    name: 🇷🇴RO_1|1.4MB/s
     password: 9f1c560b-441f-40a4-a5fd-14b81b53838e
     port: 443
     server: 72.5.43.195
+    skip-cert-verify: true
     sni: buch-3.turbo-tunnel.com
     type: hysteria2
     udp: true
-  - alpn:
-      - h2
-      - http/1.1
-    client-fingerprint: firefox
-    encryption: none
-    name: 🇷🇸RS_1|1.7MB/s
-    network: xhttp
+  - auth: 2c11e026-9a44-47f4-9232-712c7a5288ce
+    name: 🇺🇸US_1|2.5MB/s
+    obfs: salamander
+    obfs-password: QDubtywIPbBBrO05cbzysuqjcsQf66JE
+    password: 2c11e026-9a44-47f4-9232-712c7a5288ce
+    port: 8443
+    server: 179.254.186.152
+    skip-cert-verify: true
+    sni: portal-702s5.tokmods.top
+    type: hysteria2
+    udp: true
+  - name: 🇧🇪BE_1|1.2MB/s
     port: 443
-    server: 150.40.126.40
+    server: 146.70.123.98
+    skip-cert-verify: true
     tls: true
+    type: http
+    udp: true
+  - encryption: mlkem768x25519plus.native.0rtt.LiAF7TBMB4ODfh3BchCzsFXcYv-Jb87Fshc5y_MnaTU
+    http-opts:
+      headers:
+        Host:
+          - render.com
+      path:
+        - /
+    name: 🇬🇧GB_1|1.4MB/s
+    network: http
+    port: 25565
+    server: bulgaria.cdnwizardxray.com
     type: vless
     udp: true
-    uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
-    xhttp-opts:
-      host: res-g4wj.sagereef.org
-      mode: auto
-      path: /api/v1/media/upload/
-      reuse-settings:
-        max-concurrency: 16-32
-        max-connections: "0"
-      sc-max-each-post-bytes: 1000000
-      sc-min-posts-interval-ms: 30
-      x-padding-bytes: 100-1000
+    uuid: 12baad66-cc16-463b-9d0e-068b85b0591e
     xudp: true
     packet-encoding: xudp
-    servername: res-g4wj.sagereef.org
-  - client-fingerprint: firefox
-    grpc-opts:
-      grpc-service-name: fbff9296e4c2
-    name: 🇫🇷FR_1|1.3MB/s
-    network: grpc
-    port: 443
-    reality-opts:
-      public-key: 1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8
-      short-id: "5bdc33e6167b1475"
-    server: 196.196.149.4
-    tls: true
-    type: vless
+  - client-fingerprint: chrome
+    name: 🇺🇸US_2|3.7MB/s
+    network: tcp
+    password: 8d6e558e-1095-4286-90c9-954ca0d77e9b
+    port: 29375
+    server: daishu8.nanmei56654.com
+    skip-cert-verify: true
+    sni: www.itunes.com
+    type: trojan
     udp: true
-    uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-    xudp: true
-    packet-encoding: xudp
-    servername: ec5a2bg.es2.hopnode.icu
 proxy-groups:
   - name: 🚀 节点选择
     type: select
