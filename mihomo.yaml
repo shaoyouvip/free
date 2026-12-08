@@ -1,100 +1,54 @@
 proxies:
-  - auth: a4b069f8-c87a-424a-a196-46743963f06c
-    name: 🇳🇱NL_1|1.2MB/s
-    password: a4b069f8-c87a-424a-a196-46743963f06c
-    port: 443
-    server: 89.40.70.197
-    skip-cert-verify: true
-    sni: big2.cf-data-sync.ru
-    type: hysteria2
-    udp: true
-  - auth: ed27e986-9002-4e0a-aa2a-4e278afa4ebc
-    name: 🇺🇸US_1|3.0MB/s
-    password: ed27e986-9002-4e0a-aa2a-4e278afa4ebc
-    port: 443
-    server: 84.32.54.215
-    skip-cert-verify: true
-    sni: hy-us-102-154.w-mebel.pro
-    type: hysteria2
-    udp: true
-  - alpn:
-      - h3
-    auth-str: dongtaiwang.com
-    down: "55"
-    name: 🇺🇸US_2|1010KB/s
-    password: dongtaiwang.com
-    port: 11008
-    server: 38.6.222.131
-    servername: bing.com
-    skip-cert-verify: true
-    sni: bing.com
-    type: hysteria
-    up: "11"
-    udp: true
-  - name: 🇩🇪DE_1|1.2MB/s
-    port: 443
-    server: 172.64.69.89
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - client-fingerprint: ios
-    flow: xtls-rprx-vision
-    name: 🇭🇰HK_1|1.1MB/s
-    port: 47396
-    reality-opts:
-      public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-      short-id: "fa514b83"
-    server: free.fugui.lol
-    skip-cert-verify: false
-    tls: true
-    type: vless
-    udp: true
-    uuid: e9506a45-7e61-4a60-8a58-24023180b6fd
-    network: tcp
-    servername: swdist.apple.com
-  - client-fingerprint: chrome
-    encryption: none
-    name: 🇸🇪SE_1|1019KB/s
-    network: tcp
-    port: 443
-    reality-opts:
-      public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-      short-id: "5d790b096b251cd7"
-    server: 6d0d3ct.se5.h1clayd.shop
-    tls: true
-    type: vless
-    udp: true
-    uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-    xudp: true
-    packet-encoding: xudp
-    servername: 6d0d3ct.se5.h1clayd.shop
-  - down: ""
-    fingerprint: ""
-    name: 🇷🇴RO_1|1.6MB/s
-    obfs: ""
-    obfs-password: ""
+  - name: 🇷🇴RO_1|1.6MB/s
     password: 9f1c560b-441f-40a4-a5fd-14b81b53838e
     port: 443
     server: 72.5.43.195
-    skip-cert-verify: false
     sni: buch-3.turbo-tunnel.com
     type: hysteria2
-    up: ""
     udp: true
-  - down: ""
-    fingerprint: ""
-    name: 🇺🇸US_3|2.0MB/s
-    obfs: salamander
-    obfs-password: QDubtywIPbBBrO05cbzysuqjcsQf66JE
-    password: 2c11e026-9a44-47f4-9232-712c7a5288ce
-    port: 8443
-    server: 179.254.186.152
-    skip-cert-verify: false
-    sni: portal-702s5.tokmods.top
-    type: hysteria2
-    up: ""
+  - alpn:
+      - h2
+      - http/1.1
+    client-fingerprint: firefox
+    encryption: none
+    name: 🇷🇸RS_1|1.7MB/s
+    network: xhttp
+    port: 443
+    server: 150.40.126.40
+    tls: true
+    type: vless
     udp: true
+    uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+    xhttp-opts:
+      host: res-g4wj.sagereef.org
+      mode: auto
+      path: /api/v1/media/upload/
+      reuse-settings:
+        max-concurrency: 16-32
+        max-connections: "0"
+      sc-max-each-post-bytes: 1000000
+      sc-min-posts-interval-ms: 30
+      x-padding-bytes: 100-1000
+    xudp: true
+    packet-encoding: xudp
+    servername: res-g4wj.sagereef.org
+  - client-fingerprint: firefox
+    grpc-opts:
+      grpc-service-name: fbff9296e4c2
+    name: 🇫🇷FR_1|1.3MB/s
+    network: grpc
+    port: 443
+    reality-opts:
+      public-key: 1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8
+      short-id: "5bdc33e6167b1475"
+    server: 196.196.149.4
+    tls: true
+    type: vless
+    udp: true
+    uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+    xudp: true
+    packet-encoding: xudp
+    servername: ec5a2bg.es2.hopnode.icu
 proxy-groups:
   - name: 🚀 节点选择
     type: select
