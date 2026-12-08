@@ -1,50 +1,33 @@
 proxies:
-    - client-fingerprint: safari
-      flow: xtls-rprx-vision
-      name: "\U0001F1EF\U0001F1F5JP_1|1.1MB/s"
-      network: tcp
-      port: 443
-      reality-opts:
-        public-key: c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU
-        short-id: a63367d06006b716
-      server: 23.175.24.62
-      servername: www.apple.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: f0c9d84f-f740-4652-9ebb-d9dcca00c69f
-    - cipher: aes-256-gcm
-      name: "\U0001F1EE\U0001F1F9IT_1|1.6MB/s"
-      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-      port: "19999"
-      server: 202.50.253.27
-      type: ss
-      udp: true
-    - name: "\U0001F1E9\U0001F1EADE_1|2.4MB/s"
-      port: 443
-      server: 172.64.68.89
+    - alpn:
+        - h3
+      auth: 3ixaw517cxml1y9v
+      name: "\U0001F1E9\U0001F1EADE_1|1.0MB/s"
+      obfs: salamander
+      obfs-password: dk2hvmwv6shbvzji
+      password: 3ixaw517cxml1y9v
+      port: 31506
+      server: credit.last-man-app.tokenized.name
       skip-cert-verify: true
-      tls: true
-      type: http
-    - name: "\U0001F1E9\U0001F1EADE_2|1.1MB/s"
-      port: 443
-      server: 172.64.69.89
+      sni: credit.last-man-app.tokenized.name
+      type: hysteria2
+    - alpn:
+        - h3
+      auth-str: dongtaiwang.com
+      down: "55"
+      name: "\U0001F1FA\U0001F1F8US_1|1.0MB/s"
+      password: dongtaiwang.com
+      port: 11008
+      server: 38.6.222.132
+      servername: bing.com
       skip-cert-verify: true
+      sni: bing.com
       tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1F9\U0001F1FCTW_1|1.1MB/s"
-      password: exaxgqkKkd0TAMrCxeonWg==
-      port: 1443
-      server: twmoon1-cdn-route.couldflare-cdn.com
-      skip-cert-verify: false
-      sni: twmoon1-cdn-route.couldflare-cdn.com
-      tls: true
-      type: http
-      username: mrwdfNTD8M79LCukCieldrqZWqs=
+      type: hysteria
+      up: "11"
     - down: ""
       fingerprint: ""
-      name: "\U0001F1FA\U0001F1F8US_1|4.0MB/s"
+      name: "\U0001F1FA\U0001F1F8US_2|1.6MB/s"
       obfs: ""
       obfs-password: ""
       password: ed27e986-9002-4e0a-aa2a-4e278afa4ebc
@@ -58,7 +41,7 @@ proxies:
         - h2
       client-fingerprint: firefox
       encryption: none
-      name: "\U0001F1F5\U0001F1F1PL_1|2.3MB/s"
+      name: "\U0001F1F5\U0001F1F1PL_1|1.2MB/s"
       network: xhttp
       port: 443
       server: 777.gosru.com
@@ -74,31 +57,102 @@ proxies:
         sc-max-each-post-bytes: 1000000
         x-padding-bytes: 64-256
       xudp: true
-    - client-fingerprint: chrome
-      name: "\U0001F1F7\U0001F1FARU_1|1.0MB/s"
-      network: xhttp
+    - name: "\U0001F1F8\U0001F1EASE_1|1.6MB/s"
       port: 443
-      server: ru1.meowcat.me
-      servername: ru1.meowcat.me
+      server: 149.50.216.65
+      skip-cert-verify: true
       tls: true
-      type: vless
+      type: http
+    - name: "\U0001F1E9\U0001F1EADE_2|2.1MB/s"
+      password: None
+      port: 443
+      server: 149.36.50.1
+      skip-cert-verify: true
+      tls: true
+      type: http
       udp: true
-      uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
-      xhttp-opts:
-        host: ru1.meowcat.me
-        path: /3d1dff6cb6b2
-    - client-fingerprint: ios
-      flow: xtls-rprx-vision
-      name: "\U0001F1F8\U0001F1ECSG_1|1.4MB/s"
-      port: 51283
-      reality-opts:
-        public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-        short-id: fa514b83
-      server: free.fugui.lol
-      servername: swdist.apple.com
+    - name: "\U0001F1E9\U0001F1EADE_3|3.2MB/s"
+      obfs: salamander
+      obfs-password: sKt8jyHeuoAfPlYZqNqULtZAknPZatHF
+      password: /ePbb0p3SYbaNNNHIaV+f9jineCeAv0h
+      port: 8444
+      server: n-eu-kdcs.cedarloopsync.com
+      servername: n-eu-kdcs.cedarloopsync.com
       skip-cert-verify: false
-      sni: swdist.apple.com
+      sni: n-eu-kdcs.cedarloopsync.com
+      type: hysteria2
+      udp: true
+    - cipher: 2022-blake3-aes-256-gcm
+      name: "\U0001F1EB\U0001F1F7FR_1|1.3MB/s"
+      password: xsJ1P6STGKfIMQeEYxV7nz/89/4UARIulGK8gpJ5OnU=:0iv4j7EdPy80EPDNTH1phHEr7nFGA3Ciuw2di1+FURw=
+      port: "21655"
+      server: credit.last-man-app.tokenized.name
+      type: ss
+      udp: true
+    - alpn:
+        - h2
+      client-fingerprint: firefox
+      encryption: none
+      grpc-opts:
+        grpc-service-name: mobile.api.Event
+      name: "\U0001F1ED\U0001F1F7HR_1|3.4MB/s"
+      network: grpc
+      port: "443"
+      server: 45.95.169.35
+      servername: pages-q2dd.sagereef.org
       tls: true
       type: vless
       udp: true
-      uuid: e9506a45-7e61-4a60-8a58-24023180b6fd
+      uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+      xudp: true
+    - alpn:
+        - h2
+        - ' http/1.1'
+      client-fingerprint: firefox
+      encryption: none
+      name: "\U0001F1EC\U0001F1E7GB_1|1.8MB/s"
+      network: xhttp
+      port: "443"
+      server: 46.33.9.244
+      servername: net.happ-soft.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+      xhttp-opts:
+        host: net.happ-soft.com
+        mode: stream-up
+        path: /assets/v2/push/imuDlbSfrJ
+      xudp: true
+    - alpn:
+        - h2
+      client-fingerprint: firefox
+      encryption: none
+      grpc-opts:
+        grpc-service-name: mobile.api.Event
+      name: "\U0001F1ED\U0001F1F7HR_2|3.1MB/s"
+      network: grpc
+      port: "443"
+      server: shop-2pbd.sagereef.org
+      servername: shop-2pbd.sagereef.org
+      tls: true
+      type: vless
+      udp: true
+      uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+      xudp: true
+    - alpn:
+        - h2
+      client-fingerprint: firefox
+      encryption: none
+      grpc-opts:
+        grpc-service-name: mobile.api.Event
+      name: "\U0001F1ED\U0001F1F7HR_3|2.8MB/s"
+      network: grpc
+      port: "443"
+      server: 45.95.169.31
+      servername: cloud-3ijg.sagereef.org
+      tls: true
+      type: vless
+      udp: true
+      uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+      xudp: true
