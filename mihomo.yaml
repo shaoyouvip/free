@@ -1,63 +1,61 @@
 proxies:
-  - name: 🇩🇪DE_1|1.4MB/s
-    password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-    port: 443
-    server: de004.fjolskylduoryggisverndar.com
-    skip-cert-verify: true
-    type: anytls
+  - client-fingerprint: chrome
+    flow: xtls-rprx-vision
+    name: 🇩🇪DE_1|2.0MB/s
+    network: tcp
+    port: 8443
+    reality-opts:
+      public-key: KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU
+      short-id: "10e6b484e4ec"
+    server: leviko-de2021.shopingggg.ir
+    tls: true
+    type: vless
     udp: true
-    sni: de004.fjolskylduoryggisverndar.com
+    uuid: 9e42c913-9d18-46ba-8017-93bcd6fce6c2
+    servername: www.github.com
+  - alpn:
+      - h2
+      - http/1.1
+    client-fingerprint: chrome
+    name: 🇪🇸ES_1|1.0MB/s
+    network: xhttp
+    port: 2087
+    server: demsnp.welnax.ir
+    tls: true
+    type: vless
+    udp: true
+    uuid: cf333cda-0935-5b11-3b59-2617f7f59afd
+    xhttp-opts:
+      host: demsnp.welnax.ir
+      mode: auto
+      path: /945746c7d0
+      x-padding-bytes: 100-1000
+    servername: demsnp.welnax.ir
   - cipher: aes-256-gcm
-    name: 🇮🇹IT_1|3.0MB/s
+    name: 🇮🇹IT_1|1.9MB/s
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     port: 19999
     server: 202.50.253.36
     type: ss
     udp: true
-  - cipher: aes-256-gcm
-    name: 🇮🇹IT_2|3.1MB/s
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    port: 19999
-    server: 202.50.253.81
-    type: ss
-    udp: true
-  - cipher: aes-256-gcm
-    name: 🇮🇹IT_3|3.0MB/s
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    port: 19999
-    server: 202.50.253.45
-    type: ss
-    udp: true
-  - alpn:
-      - h2
-      - http/1.1
-    client-fingerprint: firefox
-    name: 🇷🇸RS_1|2.7MB/s
-    network: xhttp
+  - client-fingerprint: firefox
+    grpc-opts:
+      grpc-mode: gun
+      grpc-service-name: api.v1.StreamService
+    name: 🇸🇪SE_1|2.8MB/s
+    network: grpc
     port: 443
-    server: 150.40.126.40
+    reality-opts:
+      public-key: shReJB9qcFJwR2jR0CElV3nrLVsxbi6DCQhA2nBLN3Q
+      short-id: "d1a124bd123d6fd6"
+    server: 88.216.130.52
     tls: true
     type: vless
     udp: true
     uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
-    xhttp-opts:
-      host: res-g4wj.sagereef.org
-      mode: auto
-      path: /api/v1/media/upload/
-      sc-max-each-post-bytes: 1000000
-      sc-min-posts-interval-ms: 30
-      x-padding-bytes: 100-1000
-    servername: res-g4wj.sagereef.org
-  - name: 🇹🇼TW_1|1.5MB/s
-    password: 2902c46c8493
-    port: 443
-    server: rtifgjdr.df6h451rh.xin
-    skip-cert-verify: true
-    sni: docs.microsoft.com
-    type: anytls
-    udp: true
+    servername: cloud.on3ok.com
   - auth: 2c11e026-9a44-47f4-9232-712c7a5288ce
-    name: 🇺🇸US_1|3.0MB/s
+    name: ❓Other_1|1.8MB/s
     obfs: salamander
     obfs-password: QDubtywIPbBBrO05cbzysuqjcsQf66JE
     password: 2c11e026-9a44-47f4-9232-712c7a5288ce
@@ -67,89 +65,30 @@ proxies:
     sni: portal-702s5.tokmods.top
     type: hysteria2
     udp: true
-  - alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    name: 🇺🇸US_2|1.8MB/s
-    network: ws
-    port: 443
-    server: v5.20260721-72f1-4608-8e6d-621aa9dbfce2.ccwu.cc
-    tls: true
-    type: vless
-    udp: true
-    uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
-    ws-opts:
-      headers:
-        Host: v5.20260721-72f1-4608-8e6d-621aa9dbfce2.ccwu.cc
-      path: /m8KeSXMiVCuEBVozMsGN766ZWk
-      v2ray-http-upgrade: true
-    servername: v5.20260721-72f1-4608-8e6d-621aa9dbfce2.ccwu.cc
-  - alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    name: 🇺🇸US_3|1.4MB/s
-    network: ws
-    port: 443
-    server: h2.20260721-72f1-4608-8e6d-621aa9dbfce2.ccwu.cc
-    tls: true
-    type: vless
-    udp: true
-    uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
-    ws-opts:
-      headers:
-        Host: h2.20260721-72f1-4608-8e6d-621aa9dbfce2.ccwu.cc
-      path: /m8KeSXMiVCuEBVozMsGN766ZWk
-      v2ray-http-upgrade: true
-    servername: h2.20260721-72f1-4608-8e6d-621aa9dbfce2.ccwu.cc
-  - alpn:
-      - http/1.1
-    client-fingerprint: android
-    name: 🇺🇸US_4|1.5MB/s
-    network: xhttp
-    port: 443
-    server: y2.20260926-0x.ccwu.cc
-    tls: true
-    type: vless
-    udp: true
-    uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
-    xhttp-opts:
-      host: y2.20260926-0x.ccwu.cc
-      mode: auto
-      path: /YeG2uPgJMiscgv4o
-    servername: y2.20260926-0x.ccwu.cc
   - cipher: aes-256-gcm
-    name: 🇮🇹IT_4|3.3MB/s
+    name: 🇮🇹IT_2|1.0MB/s
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     port: 19999
-    server: 202.50.253.54
+    server: 202.50.253.27
     type: ss
     udp: true
   - cipher: aes-256-gcm
-    name: 🇮🇹IT_5|2.6MB/s
+    name: 🇮🇹IT_3|2.1MB/s
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     port: 19999
-    server: 202.50.253.99
+    server: 202.50.253.63
     type: ss
     udp: true
-  - client-fingerprint: chrome
-    flow: xtls-rprx-vision
-    name: 🇫🇮FI_1|1.8MB/s
-    network: tcp
-    port: 25353
-    reality-opts:
-      public-key: lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY
-      short-id: "664b92f5168dd1b4"
-    server: storage-finland.peregrine-sub.net
-    tls: true
-    type: vless
+  - cipher: aes-256-gcm
+    name: 🇮🇹IT_4|3.0MB/s
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 202.50.253.81
+    type: ss
     udp: true
-    uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
-    xudp: true
-    packet-encoding: xudp
-    servername: storage-finland.peregrine-sub.net
   - client-fingerprint: firefox
     encryption: none
-    name: 🇱🇹LT_1|3.3MB/s
+    name: 🇱🇹LT_1|1010KB/s
     network: tcp
     port: 443
     reality-opts:
@@ -167,7 +106,7 @@ proxies:
     encryption: none
     grpc-opts:
       grpc-service-name: sync.v1.RelayService
-    name: 🇸🇪SE_1|3.3MB/s
+    name: 🇸🇪SE_2|1.6MB/s
     network: grpc
     port: 443
     reality-opts:
@@ -185,7 +124,7 @@ proxies:
       - h2
     client-fingerprint: chrome
     encryption: none
-    name: 🇷🇺RU_1|3.0MB/s
+    name: 🇷🇺RU_1|1.4MB/s
     network: xhttp
     port: 443
     server: 48.102.213.255
@@ -200,126 +139,31 @@ proxies:
     xudp: true
     packet-encoding: xudp
     servername: ru1.meowcat.me
-  - alpn:
-      - h2
-      - http/1.1
-    client-fingerprint: chrome
-    encryption: none
-    name: 🇪🇸ES_1|2.5MB/s
-    network: xhttp
-    port: 2087
-    server: demsnp.welnax.ir
-    tls: true
-    type: vless
-    udp: true
-    uuid: cf333cda-0935-5b11-3b59-2617f7f59afd
-    xhttp-opts:
-      host: demsnp.welnax.ir
-      mode: auto
-      path: /945746c7d0
-      x-padding-bytes: 100-1000
-    xudp: true
-    packet-encoding: xudp
-    servername: demsnp.welnax.ir
-  - alpn:
-      - h2
-    client-fingerprint: chrome
-    encryption: mlkem768x25519plus.native.0rtt.JJ1WhvZSTgPblFIAsvp9dC1t0xUK7xY_x1-ipkU7dnI
-    fingerprint: CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E
-    name: 🇸🇪SE_2|3.9MB/s
-    network: xhttp
+  - auth: 9f1c560b-441f-40a4-a5fd-14b81b53838e
+    name: 🇷🇴RO_1|1.5MB/s
+    password: 9f1c560b-441f-40a4-a5fd-14b81b53838e
     port: 443
-    server: url.valuenethealth.ir
-    tls: true
-    type: vless
+    server: 72.5.43.195
+    skip-cert-verify: true
+    sni: buch-3.turbo-tunnel.com
+    type: hysteria2
     udp: true
-    uuid: e1d26d48-1485-f0af-3289-c4b4eeead539
-    xhttp-opts:
-      host: zormqavel.global.ssl.fastly.net
-      mode: auto
-      path: /
-      reuse-settings:
-        c-max-reuse-times: "0"
-        h-keep-alive-period: 5
-        h-max-request-times: 300-600
-        h-max-reusable-secs: 180-300
-        max-concurrency: 2-4
-        max-connections: "0"
-      x-padding-bytes: 32-256
-    xudp: true
-    packet-encoding: xudp
-    servername: sni.valuenethealth.ir
-  - alterId: 0
-    cipher: auto
-    name: 🇭🇰HK_1|3.4MB/s
-    network: ws
-    port: 666
-    server: 0:0:0:0:0:ffff:8d0b:9561
-    skip-cert-verify: false
-    tls: false
-    type: vmess
-    udp: true
-    uuid: rootface
-    ws-opts:
-      headers: {}
-      path: /tg@rootface
-    xudp: true
-    packet-encoding: xudp
-  - client-fingerprint: chrome
-    name: 🇺🇸US_5|2.6MB/s
-    network: ws
-    password: 45c47cfa-67da-47e0-b20b-5efa674e6a9b
+  - name: 🇳🇱NL_1|2.4MB/s
+    password: a4b069f8-c87a-424a-a196-46743963f06c
     port: 443
-    server: 104.16.75.127
-    skip-cert-verify: false
-    sni: unnes.ac.id.r3xxe.eu.cc
-    type: trojan
+    server: 89.40.70.197
+    sni: big2.cf-data-sync.ru
+    type: hysteria2
     udp: true
-    ws-opts:
-      headers:
-        User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/45.0.2454.93 Safari/537.36
-      path: /us-gllc
-  - client-fingerprint: chrome
-    encryption: none
-    name: 🇺🇸US_6|1.9MB/s
-    network: ws
+  - name: 🇳🇱NL_2|4.2MB/s
+    password: a4b069f8-c87a-424a-a196-46743963f06c
     port: 443
-    server: 185.18.250.252
-    tls: true
-    type: vless
+    server: big2.cf-data-sync.ru
+    sni: big2.cf-data-sync.ru
+    type: hysteria2
     udp: true
-    uuid: f77299ea-e13d-417d-8cdc-ce5566dfc94b
-    ws-opts:
-      headers:
-        Host: edu.ruangguru.com.r3xxe.eu.cc
-        User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/47.0.2526.111 Safari/537.36
-      path: /nl-tw
-    xudp: true
-    packet-encoding: xudp
-    servername: edu.ruangguru.com.r3xxe.eu.cc
   - client-fingerprint: chrome
-    encryption: none
-    name: 🇳🇱NL_1|2.2MB/s
-    network: ws
-    port: 443
-    server: 188.114.97.6
-    tls: true
-    type: vless
-    udp: true
-    uuid: c148c68d-aba0-44b8-8f93-ded816246e2c
-    ws-opts:
-      headers:
-        Host: zaintest.vuclip.com.r3xxe.eu.cc
-        User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/58.0.3029.110 Safari/537.36
-      path: /us-gllc
-    xudp: true
-    packet-encoding: xudp
-    servername: zaintest.vuclip.com.r3xxe.eu.cc
-  - client-fingerprint: chrome
-    name: 🇭🇰HK_2|1.6MB/s
+    name: 🇭🇰HK_1|1.2MB/s
     password: 2902c46c8493
     port: 443
     server: ibsdsf.df6h451rh.xin
@@ -327,165 +171,7 @@ proxies:
     sni: docs.microsoft.com
     type: anytls
     udp: true
-  - name: 🇸🇪SE_3|3.3MB/s
-    port: 443
-    server: 149.50.216.65
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - client-fingerprint: chrome
-    name: 🇰🇷KR_1|1.7MB/s
-    network: ws
-    port: 443
-    server: 140.245.65.122
-    tls: true
-    type: vless
-    udp: true
-    uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
-    ws-opts:
-      headers:
-        Host: 8t.de5.net
-      path: /5e90a83d-4082-42c1-abcf-bd5f06dee084
-      early-data-header-name: Sec-WebSocket-Protocol
-      max-early-data: 2048
-    servername: 8t.de5.net
-  - client-fingerprint: chrome
-    name: 🇸🇬SG_1|2.3MB/s
-    network: ws
-    port: 443
-    server: 139.162.33.165
-    tls: true
-    type: vless
-    udp: true
-    uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
-    ws-opts:
-      headers:
-        Host: 6t.us.ci
-      path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c
-      early-data-header-name: Sec-WebSocket-Protocol
-      max-early-data: 2048
-    servername: 6t.us.ci
-  - client-fingerprint: chrome
-    name: 🇸🇬SG_2|3.9MB/s
-    network: ws
-    port: 443
-    server: cdns.doon.eu.org
-    tls: true
-    type: vless
-    udp: true
-    uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
-    ws-opts:
-      headers:
-        Host: 6t.us.ci
-      path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c
-      early-data-header-name: Sec-WebSocket-Protocol
-      max-early-data: 2048
-    servername: 6t.us.ci
-  - client-fingerprint: chrome
-    name: 🇹🇼TW_2|2.8MB/s
-    network: ws
-    port: 443
-    server: 151.242.188.249
-    tls: true
-    type: vless
-    udp: true
-    uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
-    ws-opts:
-      headers:
-        Host: 6t.us.ci
-      path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c
-      early-data-header-name: Sec-WebSocket-Protocol
-      max-early-data: 2048
-    servername: 6t.us.ci
-  - client-fingerprint: chrome
-    name: 🇺🇸US_7|2.0MB/s
-    network: ws
-    port: 443
-    server: 45.202.243.134
-    tls: true
-    type: vless
-    udp: true
-    uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
-    ws-opts:
-      headers:
-        Host: 8t.de5.net
-      path: /5e90a83d-4082-42c1-abcf-bd5f06dee084
-      early-data-header-name: Sec-WebSocket-Protocol
-      max-early-data: 2048
-    servername: 8t.de5.net
-  - client-fingerprint: chrome
-    name: 🇺🇸US_8|1.1MB/s
-    network: ws
-    port: 443
-    server: 104.17.201.77
-    tls: true
-    type: vless
-    udp: true
-    uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
-    ws-opts:
-      headers:
-        Host: 8t.de5.net
-      path: /5e90a83d-4082-42c1-abcf-bd5f06dee084
-      early-data-header-name: Sec-WebSocket-Protocol
-      max-early-data: 2048
-    servername: 8t.de5.net
-  - client-fingerprint: chrome
-    name: 🇺🇸US_9|2.5MB/s
-    network: ws
-    port: 443
-    server: 64.23.217.234
-    tls: true
-    type: vless
-    udp: true
-    uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
-    ws-opts:
-      headers:
-        Host: 8t.de5.net
-      path: /5e90a83d-4082-42c1-abcf-bd5f06dee084
-      early-data-header-name: Sec-WebSocket-Protocol
-      max-early-data: 2048
-    servername: 8t.de5.net
-  - client-fingerprint: chrome
-    name: 🇺🇸US_10|3.4MB/s
-    network: ws
-    port: 443
-    server: 198.55.109.181
-    tls: true
-    type: vless
-    udp: true
-    uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
-    ws-opts:
-      headers:
-        Host: 6t.us.ci
-      path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c
-      early-data-header-name: Sec-WebSocket-Protocol
-      max-early-data: 2048
-    servername: 6t.us.ci
-  - client-fingerprint: chrome
-    name: 🇺🇸US_11|1.3MB/s
-    network: ws
-    port: 8443
-    server: 134.209.166.201
-    tls: true
-    type: vless
-    udp: true
-    uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
-    ws-opts:
-      headers:
-        Host: 8t.de5.net
-      path: /5e90a83d-4082-42c1-abcf-bd5f06dee084
-      early-data-header-name: Sec-WebSocket-Protocol
-      max-early-data: 2048
-    servername: 8t.de5.net
-  - name: 🇧🇪BE_1|3.1MB/s
-    port: 443
-    server: 146.70.123.98
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: 🇨🇿CZ_1|1.9MB/s
+  - name: 🇨🇿CZ_1|3.2MB/s
     password: None
     port: 9443
     server: 152.233.16.174
@@ -493,277 +179,29 @@ proxies:
     tls: true
     type: http
     udp: true
-  - name: 🇩🇪DE_2|3.9MB/s
-    password: None
-    port: 9002
-    server: 158.173.154.4
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: 🇬🇧GB_1|3.1MB/s
+  - name: 🇬🇧GB_1|1.5MB/s
     port: 443
     server: 212.102.63.31
     skip-cert-verify: true
     tls: true
     type: http
     udp: true
-  - name: 🇳🇱NL_2|2.2MB/s
+  - name: 🇳🇱NL_3|1.2MB/s
     port: 443
     server: 149.36.51.129
     skip-cert-verify: true
     tls: true
     type: http
     udp: true
-  - name: 🇳🇱NL_3|1.2MB/s
-    password: None
-    port: 9002
-    server: 84.17.47.149
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: 🇳🇱NL_4|4.2MB/s
-    password: None
-    port: 9002
-    server: 84.17.47.123
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: 🇷🇴RO_1|1.2MB/s
-    password: None
-    port: 9002
-    server: 193.176.84.24
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: 🇩🇪DE_3|3.9MB/s
-    port: 443
-    server: 172.64.69.89
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - client-fingerprint: chrome
-    name: 🇩🇪DE_4|3.5MB/s
-    network: ws
-    port: 8443
-    server: 141.101.113.189
-    tls: true
-    type: vless
-    udp: true
-    uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
-    ws-opts:
-      headers:
-        Host: iok.yunn.me
-      path: /uploads/proxyip=ProxyIP.US.CMLiussss.net
-      early-data-header-name: Sec-WebSocket-Protocol
-      max-early-data: 2560
-    servername: iok.yunn.me
-  - alterId: 0
-    cipher: auto
-    name: 🇩🇪DE_5|3.3MB/s
-    network: ws
-    port: 443
-    server: 204.12.225.226
-    skip-cert-verify: false
-    tls: true
-    type: vmess
-    udp: true
-    uuid: ee716238-0808-4db5-a6be-145dab475114
-    ws-opts:
-      headers:
-        Host: avgobeat.org
-      path: /linkvws
-    servername: avgobeat.org
-  - alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    name: 🇳🇱NL_5|1.4MB/s
-    network: ws
-    port: 443
-    server: 107.189.22.25
-    skip-cert-verify: false
-    tls: true
-    type: vless
-    udp: true
-    uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
-    ws-opts:
-      headers:
-        Host: app-base-njw3ky.pages.dev
-      path: /ws?ip=107.189.22.25:443fp=chrome
-    servername: app-base-njw3ky.pages.dev
-  - alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    name: 🇳🇱NL_6|2.6MB/s
-    network: ws
-    port: 443
-    server: 95.140.154.46
-    skip-cert-verify: false
-    tls: true
-    type: vless
-    udp: true
-    uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
-    ws-opts:
-      headers:
-        Host: app-base-njw3ky.pages.dev
-      path: /ws?ip=95.140.154.46:443fp=chrome
-    servername: app-base-njw3ky.pages.dev
-  - client-fingerprint: firefox
-    name: 🇪🇪EE_1|1.4MB/s
-    port: 443
-    reality-opts:
-      public-key: WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY
-      short-id: "8bb8b79f1b956c75"
-    server: 13.141.36.164
-    skip-cert-verify: false
-    tls: true
-    type: vless
-    udp: true
-    uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-    network: tcp
-    servername: ea3933t.fi1.h1clayd.click
-  - grpc-opts:
-      grpc-service-name: yjeyys0xs3d98qcd
-    name: 🇳🇱NL_7|3.4MB/s
-    network: grpc
-    port: 443
-    server: 187.55.160.228
-    skip-cert-verify: false
-    tls: true
-    type: vless
-    udp: true
-    uuid: c02437b5-e6cb-4359-8b0d-0ab6d2c49edf
-    servername: dune-vale.cdn.cachefleet.com
-  - client-fingerprint: edge
-    grpc-opts:
-      grpc-service-name: 99f2107b03f8
-    name: 🇺🇸US_12|1.6MB/s
-    network: grpc
-    port: 443
-    reality-opts:
-      public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-      short-id: "bd8f712209a9c283"
-    server: 153.56.230.6
-    skip-cert-verify: false
-    tls: true
-    type: vless
-    udp: true
-    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-    servername: 0592efg.us8.h1clayd.click
-  - name: 🇷🇴RO_2|3.2MB/s
-    port: 9002
-    server: 193.176.84.39
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: 🇷🇴RO_3|3.0MB/s
-    port: 9002
-    server: 193.176.84.36
-    skip-cert-verify: true
-    sni: www.bing.com
-    tls: true
-    type: http
-    udp: true
-  - name: 🇺🇸US_13|3.9MB/s
-    password: ""
-    port: 9002
-    server: 138.199.35.200
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-    username: ""
-    x-toolall-mihomo: true
-  - name: 🇺🇸US_14|2.7MB/s
-    password: "null"
-    port: 9002
-    server: 138.199.35.219
-    skip-cert-verify: true
-    sni: 138.199.35.219
-    tls: true
-    type: http
-    username: "null"
-    udp: true
-  - name: 🇷🇴RO_4|3.4MB/s
-    password: "null"
-    port: 9002
-    server: 193.176.84.35
-    skip-cert-verify: true
-    sni: 193.176.84.35
-    tls: true
-    type: http
-    username: "null"
-    udp: true
-  - name: 🇷🇴RO_5|3.0MB/s
-    port: 9002
-    server: 193.176.84.34
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: 🇺🇸US_15|2.6MB/s
+  - name: 🇺🇸US_1|1.5MB/s
     port: 9443
     server: 38.95.111.226
     skip-cert-verify: true
     tls: true
     type: http
     udp: true
-  - name: 🇹🇭TH_1|2.1MB/s
-    password: VAwyJQX0iKMJiyCw5UVK9wGH
-    port: 42000
-    server: 103.14.164.30
-    type: socks5
-    username: route164JIa2CBPxfy
-    udp: true
   - client-fingerprint: chrome
-    name: 🇭🇰HK_3|1.7MB/s
-    network: ws
-    port: 1891
-    server: 216.236.51.62
-    skip-cert-verify: true
-    tfo: false
-    tls: true
-    type: vless
-    udp: true
-    uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-    ws-opts:
-      headers:
-        Host: senflarelink-node-ze0qm5.pages.dev
-      path: /
-      v2ray-http-upgrade: false
-    servername: senflarelink-node-ze0qm5.pages.dev
-  - alpn:
-      - h3
-      - h2
-      - http/1.1
-    client-fingerprint: ios
-    encryption: none
-    name: 🇩🇪DE_6|3.9MB/s
-    network: ws
-    port: 443
-    server: 172.67.67.89
-    tls: true
-    type: vless
-    udp: true
-    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
-    ws-opts:
-      headers:
-        Host: 1.proxy2.us.ci.
-        User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/56.0.2924.87 Safari/537.36
-      path: /
-      early-data-header-name: Sec-WebSocket-Protocol
-      max-early-data: 2560
-    xudp: true
-    packet-encoding: xudp
-    servername: 1.proxy2.us.ci.
-  - client-fingerprint: chrome
-    name: 🇭🇰HK_4|2.0MB/s
+    name: 🇭🇰HK_2|2.2MB/s
     password: 0324fbc29561
     port: 443
     server: 5641sdds.df6h451rh.xin
@@ -772,403 +210,31 @@ proxies:
     sni: images.ctfassets.net
     type: anytls
     udp: true
-  - ip: 172.16.0.2/32
-    ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
-    mtu: 1280
-    name: ❓Other_1|1.6MB/s
-    port: 955
-    private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
-    public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-    reserved:
-      - 0
-      - 0
-      - 0
-    server: 8.6.112.100
-    type: wireguard
-    udp: true
-  - ip: 172.16.0.2/32
-    keepalive: "5"
-    mtu: 1280
-    name: 🇨🇳CN_1|1.1MB/s
-    persistent-keepalive: "5"
-    port: 4500
-    private-key: AF2nx4tmsO5yJFZHnTkUxGAcnWMhKUWrhfCgJJ79Ylg=
-    public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-    reserved:
-      - 4
-      - 150
-      - 196
-    server: 162.159.192.3
-    type: wireguard
-    udp: true
-    wnoise: quic
-    wnoisecount: "5"
-    wnoisedelay: "5"
-    wpayloadsize: 40-90
-  - name: 🇷🇴RO_6|2.2MB/s
-    port: 9002
-    server: 193.176.84.27
-    skip-cert-verify: true
-    sni: www.bing.com
-    tls: true
-    type: http
-    udp: true
-  - name: 🇷🇴RO_7|2.7MB/s
-    port: 9002
-    server: 193.176.84.32
-    skip-cert-verify: true
-    sni: www.bing.com
-    tls: true
-    type: http
-    udp: true
-  - name: 🇷🇴RO_8|1016KB/s
-    port: 9002
-    server: 193.176.84.20
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: 🇷🇴RO_9|2.2MB/s
-    port: 9002
-    server: 193.176.84.36
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - client-fingerprint: firefox
-    encryption: none
-    flow: xtls-rprx-vision
-    name: 🇩🇪DE_7|2.8MB/s
-    network: tcp
-    port: 8443
-    reality-opts:
-      public-key: KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU
-      short-id: "10e6b484e4ec"
-    server: 152.53.182.222
-    tls: true
-    type: vless
-    udp: true
-    uuid: 9e42c913-9d18-46ba-8017-93bcd6fce6c2
-    xudp: true
-    packet-encoding: xudp
-    servername: www.github.com
-  - client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    name: 🇸🇪SE_4|2.6MB/s
-    network: tcp
-    port: 443
-    reality-opts:
-      public-key: UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8
-      short-id: "a712c20c9ae9fc24"
-    server: 212.2.36.103
-    tls: true
-    type: vless
-    udp: true
-    uuid: 6b15d456-3843-411d-9812-da7a57df4e0a
-    xudp: true
-    packet-encoding: xudp
-    servername: e9cc2et.se-p1.hopnode.icu
   - alpn:
       - h3
-      - h2
-      - http/1.1
+      - " http/1.1"
+      - " h2"
     client-fingerprint: chrome
     encryption: none
-    name: 🇩🇪DE_8|2.5MB/s
+    name: 🇳🇱NL_4|1.0MB/s
     network: xhttp
     port: 443
-    server: irt3.mahse.ir
+    server: 3.169.84.61
     tls: true
     type: vless
     udp: true
-    uuid: 00dc293b-ebf7-4487-a51b-f54fcff005ab
+    uuid: e23dc6f2-6042-4e52-ad4d-0ee11fc92dec
     xhttp-opts:
-      host: irt3.mahse.ir
-      mode: auto
-      path: /germ
-      x-padding-bytes: 100-1000
-    xudp: true
-    packet-encoding: xudp
-    servername: irt3.mahse.ir
-  - name: 🇮🇩ID_1|2.1MB/s
-    password: APJ7RmY9
-    port: 62000
-    server: 202.155.99.32
-    skip-cert-verify: true
-    type: socks5
-    username: gebHTLF6
-    udp: true
-  - alpn:
-      - h2
-      - http/1.1
-    client-fingerprint: ios
-    encryption: none
-    name: 🇪🇸ES_2|1017KB/s
-    network: xhttp
-    port: 2087
-    server: demsnp.welnax.ir
-    tls: true
-    type: vless
-    udp: true
-    uuid: 4b4c75c8-d676-5215-e937-512446a5638b
-    xhttp-opts:
-      host: demsnp.welnax.ir
-      mode: auto
-      path: /945746c7d0
-      x-padding-bytes: 100-1000
-    xudp: true
-    packet-encoding: xudp
-    servername: demsnp.welnax.ir
-  - alpn:
-      - http/1.1
-    client-fingerprint: android
-    name: 🇺🇸US_16|2.0MB/s
-    network: xhttp
-    port: 443
-    server: rrr.260920-006.ccwu.cc
-    tls: true
-    type: vless
-    udp: true
-    uuid: ec613575-5972-41c9-a50f-9577bcd96ce3
-    xhttp-opts:
-      host: rrr.260920-006.ccwu.cc
-      mode: auto
-      path: /NgInAz8EvgxBHueA9ne8tqLzLX
-    servername: rrr.260920-006.ccwu.cc
-  - client-fingerprint: firefox
-    encryption: none
-    name: 🇫🇮FI_2|1.2MB/s
-    network: xhttp
-    port: 443
-    reality-opts:
-      public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-      short-id: ""
-    server: r8.pythonmakemigreat.wiki
-    tls: true
-    type: vless
-    udp: true
-    uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-    xhttp-opts:
+      host: d12e8whhdr6uuh.cloudfront.net
       mode: packet-up
-      path: /
-      reuse-settings:
-        max-connections: "3"
-      x-padding-bytes: 100-500
+      path: /cf
     xudp: true
     packet-encoding: xudp
-    servername: cdn.study.golangwikito.cfd
-  - client-fingerprint: chrome
-    name: 🇪🇸ES_3|1.1MB/s
-    network: xhttp
-    port: 2087
-    server: demsnp.welnax.ir
-    tls: true
-    type: vless
-    udp: true
-    uuid: 6e19662f-5f17-187a-5675-3d09fd6e2d21
-    xhttp-opts:
-      host: demsnp.welnax.ir
-      mode: auto
-      path: /945746c7d0
-    xudp: true
-    packet-encoding: xudp
-    servername: demsnp.welnax.ir
-  - client-fingerprint: chrome
-    name: 🇩🇪DE_9|1.1MB/s
-    network: tcp
-    port: 443
-    reality-opts:
-      public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
-      short-id: "e572b6579ea525d4"
-    server: 91.193.18.196
-    tls: true
-    type: vless
-    udp: true
-    uuid: 26843758-24de-4f76-b5d0-624038e353c4
-    xudp: true
-    packet-encoding: xudp
-    servername: 71b840t.de7.h1clayd.click
-  - alpn:
-      - h2
-      - http/1.1
-    client-fingerprint: chrome
-    name: 🇪🇸ES_4|1.3MB/s
-    network: xhttp
-    port: 2087
-    server: demsn.welnax.ir
-    tls: true
-    type: vless
-    udp: true
-    uuid: 1915a834-9e8f-8d6e-04e8-13a2f6acde16
-    xhttp-opts:
-      host: demsn.welnax.ir
-      mode: auto
-      path: /945746c7d0
-      x-padding-bytes: 100-1000
-    xudp: true
-    packet-encoding: xudp
-    servername: demsn.welnax.ir
-  - client-fingerprint: safari
-    encryption: none
-    name: 🇫🇮FI_3|2.8MB/s
-    network: xhttp
-    port: 8443
-    reality-opts:
-      public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-      short-id: "40a4b9403abe554c"
-    server: r7.pythonmakemigreat.wiki
-    tls: true
-    type: vless
-    udp: true
-    uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-    xhttp-opts:
-      mode: packet-up
-      path: /
-      reuse-settings:
-        max-connections: "3"
-      x-padding-bytes: 100-500
-    xudp: true
-    packet-encoding: xudp
-    servername: cdn.study.golangwikito.cfd
-  - name: 🇲🇽MX_1|1.7MB/s
-    password: sZnD8GTz
-    port: 42000
-    server: 144.225.47.68
-    skip-cert-verify: true
-    type: socks5
-    username: DJy1T0dt
-    udp: true
-  - name: 🇯🇵JP_1|1009KB/s
-    password: EGJDy5Kg
-    port: 42000
-    server: 103.248.150.50
-    skip-cert-verify: true
-    type: socks5
-    username: paZFN3JA
-    udp: true
-  - alpn:
-      - http/1.1
-    client-fingerprint: android
-    encryption: none
-    name: 🇺🇸US_17|2.4MB/s
-    network: xhttp
-    port: 443
-    server: rrrrrrrr.260920-006.ccwu.cc
-    tls: true
-    type: vless
-    udp: true
-    uuid: ec613575-5972-41c9-a50f-9577bcd96ce3
-    xhttp-opts:
-      mode: auto
-      path: /NgInAz8EvgxBHueA9ne8tqLzLX
-    xudp: true
-    packet-encoding: xudp
-    servername: rrrrrrrr.260920-006.ccwu.cc
-  - client-fingerprint: firefox
-    grpc-opts:
-      grpc-service-name: fbff9296e4c2
-    name: 🇫🇷FR_1|3.1MB/s
-    network: grpc
-    port: 443
-    reality-opts:
-      public-key: 1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8
-      short-id: "5bdc33e6167b1475"
-    server: 196.196.149.4
-    tls: true
-    type: vless
-    udp: true
-    uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-    xudp: true
-    packet-encoding: xudp
-    servername: ec5a2bg.es2.hopnode.icu
-  - alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    name: 🇺🇸US_18|1.3MB/s
-    network: ws
-    password: vP!XvZBNdw.e*ddSgmH!
-    port: 2096
-    server: 104.18.0.181
-    skip-cert-verify: false
-    sni: n0q4XPrJ2D4X4PRCQ29L8JKCZd0.pAGES.dev
-    type: trojan
-    udp: true
-    ws-opts:
-      headers:
-        User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/70.0.3538.102 Safari/537.36
-      path: /tr/ZFttmjSqvda5ohOQ
-      early-data-header-name: Sec-WebSocket-Protocol
-      max-early-data: 2560
-  - client-fingerprint: firefox
-    grpc-opts:
-      grpc-service-name: 929bd1552ca3
-    name: 🇳🇱NL_8|1.4MB/s
-    network: grpc
-    port: 443
-    reality-opts:
-      public-key: i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ
-      short-id: "fc8e5fe34703dbb7"
-    server: 164.5.225.144
-    tls: true
-    type: vless
-    udp: true
-    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-    xudp: true
-    packet-encoding: xudp
-    servername: a5f590g.nl9.hopnode.icu
-  - name: 🇨🇲CM_1|1.7MB/s
-    password: ""
-    port: 8089
-    server: 102.244.78.61
-    skip-cert-verify: true
-    type: http
-    username: ""
-    udp: true
-  - client-fingerprint: qq
-    encryption: none
-    name: 🇫🇮FI_4|2.5MB/s
-    network: xhttp
-    port: 8443
-    reality-opts:
-      public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-      short-id: ""
-    server: r8.pythonmakemigreat.wiki
-    tls: true
-    type: vless
-    udp: true
-    uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-    xhttp-opts:
-      mode: packet-up
-      path: /
-      reuse-settings:
-        max-connections: "3"
-      x-padding-bytes: 100-500
-    xudp: true
-    packet-encoding: xudp
-    servername: cdn.study.golangwikito.cfd
-  - client-fingerprint: chrome
-    encryption: none
-    name: 🇨🇭CH_1|3.0MB/s
-    network: xhttp
-    port: 443
-    reality-opts:
-      public-key: KsGVSj0SERucXqAqKbxFRIv5qioIhW5tCE33Bra2eQE
-      short-id: "c898929c408fec52"
-    server: 153.56.229.45
-    tls: true
-    type: vless
-    udp: true
-    uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-    xhttp-opts:
-      path: /958588e311e6
-    xudp: true
-    packet-encoding: xudp
-    servername: e3b2d8x.ch1.h1clayd.click
+    servername: d12e8whhdr6uuh.cloudfront.net
   - client-fingerprint: firefox
     grpc-opts:
       grpc-service-name: mobile.api.Event
-    name: 🇷🇸RS_2|3.1MB/s
+    name: 🇷🇸RS_1|2.4MB/s
     network: grpc
     port: 443
     server: static-7wpa.sagereef.org
@@ -1184,7 +250,7 @@ proxies:
     client-fingerprint: firefox
     grpc-opts:
       grpc-service-name: mobile.api.Event
-    name: 🇷🇸RS_3|2.8MB/s
+    name: 🇷🇸RS_2|1.4MB/s
     network: grpc
     port: 443
     server: 150.40.126.36
@@ -1195,132 +261,354 @@ proxies:
     xudp: true
     packet-encoding: xudp
     servername: static-7wpa.sagereef.org
-  - name: 🇲🇽MX_2|1.2MB/s
-    password: x
-    port: 7161
-    server: fireside.bringyour.com
-    skip-cert-verify: true
+  - client-fingerprint: ios
+    flow: xtls-rprx-vision
+    name: 🇭🇰HK_3|1.2MB/s
+    port: 47396
+    reality-opts:
+      public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+      short-id: "fa514b83"
+    server: free.fugui.lol
+    skip-cert-verify: false
     tls: true
-    type: http
-    username: 06H2R6TPO0PCQ6PD8FNG0BM659IDLVPARLC1MHFJG0D59PRU2K9UMM2J3K
+    type: vless
     udp: true
-    sni: fireside.bringyour.com
-  - name: 🇳🇱NL_9|2.3MB/s
-    password: ""
+    uuid: 36edddde-95f7-4f30-966e-6c19c737ef55
+    network: tcp
+    servername: swdist.apple.com
+  - alpn:
+      - h2
+    client-fingerprint: firefox
+    grpc-opts:
+      grpc-service-name: mobile.api.Event
+    name: 🇭🇷HR_1|1.6MB/s
+    network: grpc
     port: 443
-    server: 5.2.73.112
-    skip-cert-verify: true
+    server: 45.95.169.31
+    skip-cert-verify: false
     tls: true
-    type: http
+    type: vless
+    udp: true
+    uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+    servername: cloud-3ijg.sagereef.org
+  - client-fingerprint: firefox
+    grpc-opts:
+      grpc-service-name: 7b9452553f64
+    name: 🇩🇪DE_2|1.8MB/s
+    network: grpc
+    port: 443
+    reality-opts:
+      public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
+      short-id: "54a479e84023e8c0"
+    server: 89.150.40.253
+    skip-cert-verify: false
+    tls: true
+    type: vless
+    udp: true
+    uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+    servername: c2a3fcg.de27.hopnode.icu
+  - name: 🇭🇰HK_4|5.3MB/s
+    password: 9ec9f3de-cb43-418e-9377-22e5e404c784
+    port: 27110
+    server: hkff.fzvip1.com
+    skip-cert-verify: true
+    sni: www.biliimg.com
+    type: trojan
+    udp: true
+    network: tcp
+  - client-fingerprint: ios
+    encryption: none
+    flow: xtls-rprx-vision
+    name: 🇭🇰HK_5|1.1MB/s
+    network: tcp
+    port: 47396
+    reality-opts:
+      public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+      short-id: "fa514b83"
+    server: free.fugui.lol
+    tls: true
+    type: vless
+    udp: true
+    uuid: 36edddde-95f7-4f30-966e-6c19c737ef55
+    xudp: true
+    packet-encoding: xudp
+    servername: swdist.apple.com
+  - name: 🇳🇱NL_5|1.9MB/s
+    password: ""
+    port: 1080
+    server: 5.255.99.75
+    type: socks5
     username: ""
     udp: true
-  - name: 🇵🇱PL_1|2.6MB/s
-    password: ""
+  - alpn:
+      - h2
+    client-fingerprint: qq
+    encryption: none
+    grpc-opts:
+      grpc-service-name: 67h2o3erm0t9imsj
+    name: 🇳🇱NL_6|1.9MB/s
+    network: grpc
     port: 443
-    server: 151.115.54.133
-    skip-cert-verify: true
+    server: 187.55.160.52
     tls: true
-    type: http
-    username: ""
+    type: vless
     udp: true
-  - name: 🇺🇸US_19|1.3MB/s
-    password: fbx73bt1e7mv
+    uuid: 7ea5cbf3-79eb-40f2-98d1-d50e51a6e3e5
+    xudp: true
+    packet-encoding: xudp
+    servername: thistle-reach.cdn.cachefleet.com
+  - alpn:
+      - h2
+      - http/1.1
+    client-fingerprint: chrome
+    encryption: none
+    name: 🇪🇸ES_2|1.2MB/s
+    network: xhttp
+    port: 2087
+    server: demsnp.welnax.ir
+    tls: true
+    type: vless
+    udp: true
+    uuid: 235a314a-d480-520e-fcd2-9820cc7b57b9
+    xhttp-opts:
+      host: demsnp.welnax.ir
+      mode: auto
+      path: /945746c7d0
+      x-padding-bytes: 100-1000
+    xudp: true
+    packet-encoding: xudp
+    servername: demsnp.welnax.ir
+  - name: 🇹🇭TH_1|1.3MB/s
+    password: VAwyJQX0iKMJiyCw5UVK9wGH
+    port: 42000
+    server: 103.14.164.202
+    skip-cert-verify: true
+    type: socks5
+    username: route164JIa2CBPxfy
+    udp: true
+  - client-fingerprint: chrome
+    encryption: none
+    name: 🇫🇷FR_1|1.5MB/s
+    network: xhttp
+    port: 443
+    server: 78.17.109.174
+    tls: true
+    type: vless
+    udp: true
+    uuid: 3d0ae1b0-0baf-49f7-b616-1e22cde6f2ec
+    xhttp-opts:
+      host: newmama.baklajann.ru
+      mode: auto
+      path: /
+    xudp: true
+    packet-encoding: xudp
+    servername: newmama.baklajann.ru
+  - client-fingerprint: chrome
+    encryption: none
+    name: 🇵🇱PL_1|1.4MB/s
+    network: xhttp
+    port: 443
+    server: 162.248.166.71
+    tls: true
+    type: vless
+    udp: true
+    uuid: 3d0ae1b0-0baf-49f7-b616-1e22cde6f2ec
+    xhttp-opts:
+      host: 51.baklajann.ru
+      mode: auto
+      path: /
+    xudp: true
+    packet-encoding: xudp
+    servername: 51.baklajann.ru
+  - client-fingerprint: chrome
+    name: 🇸🇪SE_3|1.1MB/s
+    network: ws
+    port: 2087
+    server: cdn2.misagh.my.id
+    tls: true
+    type: vless
+    udp: true
+    uuid: 0da4d54c-89b4-4566-b564-dcf5e5d60777
+    ws-opts:
+      headers:
+        Host: cdn2.misagh.my.id
+        User-Agent: Mozilla/5.0 (Windows NT 6.2; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/46.0.2490.80 Safari/537.36
+      path: /ws
+    xudp: true
+    packet-encoding: xudp
+    servername: cdn2.misagh.my.id
+  - client-fingerprint: safari
+    name: 🇫🇮FI_1|1.1MB/s
+    network: xhttp
+    port: 8443
+    reality-opts:
+      public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+      short-id: ""
+    server: r9.pythonmakemigreat.wiki
+    tls: true
+    type: vless
+    udp: true
+    uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+    xhttp-opts:
+      mode: packet-up
+      path: /
+      reuse-settings:
+        max-connections: "3"
+      x-padding-bytes: 100-500
+    xudp: true
+    packet-encoding: xudp
+    servername: stream.study.golangwikito.cfd
+  - client-fingerprint: firefox
+    encryption: none
+    name: 🇷🇺RU_2|1.5MB/s
+    network: ws
+    port: 443
+    server: 178.170.197.156
+    tls: true
+    type: vless
+    udp: true
+    uuid: 286f916f-684b-4308-8550-7f53634b6e53
+    ws-opts:
+      headers:
+        Host: ""
+        User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+          Chrome/65.0.3325.181 Safari/537.36
+      path: /media/stream/App9iDhytmdg
+    xudp: true
+    packet-encoding: xudp
+    servername: spetsmashlo.online
+  - client-fingerprint: chrome
+    name: 🇳🇱NL_7|1.9MB/s
+    network: ws
+    port: 2096
+    server: 172.67.251.210
+    tls: true
+    type: vless
+    udp: true
+    uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+    ws-opts:
+      headers:
+        Host: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
+        User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/60.0.3112.113 Safari/537.36
+      path: /
+    xudp: true
+    packet-encoding: xudp
+    servername: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
+  - client-fingerprint: firefox
+    grpc-opts:
+      grpc-service-name: fbff9296e4c2
+    name: 🇫🇷FR_2|1.5MB/s
+    network: grpc
+    port: 443
+    reality-opts:
+      public-key: 1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8
+      short-id: "5bdc33e6167b1475"
+    server: 196.196.149.4
+    tls: true
+    type: vless
+    udp: true
+    uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+    xudp: true
+    packet-encoding: xudp
+    servername: ec5a2bg.es2.hopnode.icu
+  - client-fingerprint: chrome
+    encryption: none
+    name: 🇵🇱PL_2|3.8MB/s
+    network: xhttp
+    port: 443
+    server: 151.245.92.73
+    tls: true
+    type: vless
+    udp: true
+    uuid: 3d0ae1b0-0baf-49f7-b616-1e22cde6f2ec
+    xhttp-opts:
+      host: mama542.baklajann.ru
+      mode: auto
+      path: /
+    xudp: true
+    packet-encoding: xudp
+    servername: mama542.baklajann.ru
+  - alterId: "0"
+    cipher: auto
+    http-opts:
+      headers: {}
+      path:
+        - /3x
+    name: 🇺🇸US_2|2.4MB/s
+    network: http
+    port: 52080
+    server: 107.172.18.132
+    skip-cert-verify: false
+    tls: false
+    type: vmess
+    udp: true
+    uuid: 2ceddc69-0f1a-44b2-b7b3-fd6674c3fc59
+    xudp: true
+    packet-encoding: xudp
+  - client-fingerprint: firefox
+    encryption: none
+    grpc-opts:
+      grpc-service-name: 90732bd0dee6
+    name: 🇩🇪DE_3|2.0MB/s
+    network: grpc
+    port: 443
+    reality-opts:
+      public-key: FOELi4JGyapB-VdrqkHfuhTBVK6sU_zprtlebSy2klo
+      short-id: "6b8523f2adffa1ee"
+    server: 91fa65g.de-p1.hopnode.icu
+    tls: true
+    type: vless
+    udp: true
+    uuid: ba93203b-4f07-4bd1-a170-6f19d93665bf
+    xudp: true
+    packet-encoding: xudp
+    servername: 91fa65g.de-p1.hopnode.icu
+  - alpn:
+      - h2
+    client-fingerprint: qq
+    grpc-opts:
+      grpc-service-name: yjeyys0xs3d98qcd
+    name: 🇳🇱NL_8|1.5MB/s
+    network: grpc
+    port: 443
+    server: 187.55.160.228
+    tls: true
+    type: vless
+    udp: true
+    uuid: 8dfe0fdd-dceb-40f4-84ad-8bd700f35a52
+    xudp: true
+    packet-encoding: xudp
+    servername: dune-vale.cdn.cachefleet.com
+  - client-fingerprint: chrome
+    encryption: none
+    name: 🇨🇭CH_1|1.7MB/s
+    network: xhttp
+    port: 443
+    reality-opts:
+      public-key: KsGVSj0SERucXqAqKbxFRIv5qioIhW5tCE33Bra2eQE
+      short-id: "c898929c408fec52"
+    server: 153.56.229.45
+    tls: true
+    type: vless
+    udp: true
+    uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+    xhttp-opts:
+      path: /958588e311e6
+    xudp: true
+    packet-encoding: xudp
+    servername: e3b2d8x.ch1.h1clayd.click
+  - name: 🇺🇸US_3|2.2MB/s
+    password: wxm83mqupmpl
     port: 44445
     server: brd.superproxy.io
     skip-cert-verify: true
     tls: true
     type: http
-    username: brd-customer-hl_2e43c127-zone-isp_proxy1-ip-91.108.207.118
+    username: brd-customer-hl_4f3e0f76-zone-isp_proxy1-ip-31.204.22.22
     udp: true
     sni: brd.superproxy.io
-  - name: 🇰🇷KR_2|1.5MB/s
-    password: x
-    port: 7167
-    server: by-us-fmt-5-edge-1.bringyour.com
-    skip-cert-verify: true
-    tls: true
-    type: http
-    username: 06H2VK1M24UEOEIK4IDHB9M81L8F4FO9BF0ALSHG28D1P0GJRV5UI7FBHO
-    udp: true
-    sni: by-us-fmt-5-edge-1.bringyour.com
-  - name: 🇺🇸US_20|1.9MB/s
-    password: None
-    port: 9002
-    server: 138.199.35.211
-    skip-cert-verify: true
-    tls: true
-    type: http
-    username: "null"
-    udp: true
-  - alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    name: 🇳🇱NL_10|2.6MB/s
-    network: ws
-    password: vP!XvZBNdw.e*ddSgmH!
-    port: 2096
-    server: 188.114.96.0
-    skip-cert-verify: false
-    sni: N0Q4xprJ2d4X4pRCQ29l8JkcZd0.paGES.DeV
-    type: trojan
-    udp: true
-    ws-opts:
-      headers:
-        User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/55.0.2883.87 Safari/537.36
-      path: /tr/lqCTAonDgcErIZylZuNyy
-      early-data-header-name: Sec-WebSocket-Protocol
-      max-early-data: 2560
-  - name: 🇷🇴RO_10|4.0MB/s
-    port: 9002
-    server: 193.176.84.40
-    skip-cert-verify: true
-    sni: www.bing.com
-    tls: true
-    type: http
-    udp: true
-  - name: 🇷🇴RO_11|1.5MB/s
-    port: 9002
-    server: 193.176.84.39
-    skip-cert-verify: true
-    sni: www.bing.com
-    tls: true
-    type: http
-    udp: true
-  - name: 🇷🇴RO_12|2.1MB/s
-    port: 9002
-    server: 193.176.84.30
-    skip-cert-verify: true
-    sni: www.bing.com
-    tls: true
-    type: http
-    udp: true
-  - name: 🇷🇴RO_13|3.3MB/s
-    port: 9002
-    server: 193.176.84.35
-    skip-cert-verify: true
-    sni: www.bing.com
-    tls: true
-    type: http
-    udp: true
-  - name: 🇺🇸US_21|1.2MB/s
-    password: "null"
-    port: 443
-    server: 38.247.141.135
-    skip-cert-verify: true
-    tls: true
-    type: http
-    username: "null"
-    udp: true
-  - name: 🇮🇱IL_1|2.3MB/s
-    password: ""
-    port: 443
-    server: 62.90.77.30
-    skip-cert-verify: true
-    tls: true
-    type: http
-    username: ""
-    udp: true
 proxy-groups:
   - name: 🚀 节点选择
     type: select
