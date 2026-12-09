@@ -1,18 +1,30 @@
 proxies:
-  - client-fingerprint: ios
-    flow: xtls-rprx-vision
-    name: 🇯🇵JP_1|4.1MB/s
-    network: tcp
-    port: 54321
-    reality-opts:
-      public-key: lUAIL2pckjRfQk11ttEJM4GWPp_h5VZK_c95eGxcBgs
-      short-id: "28b45d31"
-    server: aws-hk.nekocloud.pw
+  - alpn:
+      - http/1.1
+    client-fingerprint: chrome
+    encryption: none
+    name: 🇩🇪DE_1|1.1MB/s
+    network: ws
+    port: 443
+    server: 18.173.205.64
     tls: true
     type: vless
     udp: true
-    uuid: 5156b999-b946-4d6f-a17f-91df2d1101dc
-    servername: download-porter.hoyoverse.com
+    uuid: 656823aa-f266-4698-b462-1c7d68076d14
+    ws-opts:
+      headers:
+        Host: d2xs59pu74epaq.cloudfront.net
+        User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+          Chrome/70.0.3538.77 Safari/537.36
+      path: /?//
+    xudp: true
+    packet-encoding: xudp
+    servername: d2xs59pu74epaq.cloudfront.net
+  - name: 🇰🇷KR_1|1.5MB/s
+    port: 1080
+    server: 183.106.215.208
+    type: socks5
+    udp: true
 proxy-groups:
   - name: 🚀 节点选择
     type: select
