@@ -1,23 +1,31 @@
 proxies:
-  - alpn:
-      - h2
-      - http/1.1
-    client-fingerprint: firefox
-    name: 🇫🇷FR_1|2.7MB/s
-    network: xhttp
-    port: 30001
-    server: 213.152.171.12
-    tls: true
-    type: vless
-    udp: true
-    uuid: 01d94c01-2b35-4449-a374-e4bceb202a3e
-    xhttp-opts:
-      mode: auto
-      path: /
-    servername: mama7a.baklajann.ru
   - alterId: 0
     cipher: auto
-    name: 🇺🇸US_1|1.1MB/s
+    name: 🇨🇭CH_1|2.6MB/s
+    port: 11371
+    server: 178.83.209.132
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    udp: true
+    network: tcp
+    servername: xmfhlpy.com
+  - alterId: 0
+    cipher: auto
+    name: 🇮🇹IT_1|2.3MB/s
+    port: 11371
+    server: 185.164.175.6
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    udp: true
+    network: tcp
+    servername: xmfhlpy.com
+  - alterId: 0
+    cipher: auto
+    name: 🇺🇸US_1|2.2MB/s
     port: 1270
     server: 173.232.182.44
     skip-cert-verify: true
@@ -29,7 +37,7 @@ proxies:
     servername: xmfhlpy.com
   - alterId: 0
     cipher: auto
-    name: 🇺🇸US_2|1.1MB/s
+    name: 🇺🇸US_2|1.0MB/s
     port: 1270
     server: 173.232.182.53
     skip-cert-verify: true
@@ -40,18 +48,25 @@ proxies:
     network: tcp
     servername: xmfhlpy.com
   - client-fingerprint: chrome
-    name: 🇩🇪DE_1|2.5MB/s
+    encryption: none
+    name: 🇳🇱NL_1|1.1MB/s
     network: tcp
-    password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-    port: 20003
-    server: sclass-c2.catcat321.com
-    skip-cert-verify: false
-    sni: hk.catxstar.com
-    type: trojan
+    port: 2087
+    reality-opts:
+      public-key: JyAvxc9er4U0SswyeRtv5LXXYxS1zpatMV-CDSrsERE
+      short-id: "26b68cd8e3965ef1"
+      support-x25519mlkem768: true
+    server: vi.amiranvip.sbs
+    tls: true
+    type: vless
     udp: true
+    uuid: 672d569f-8ea0-41a0-a77a-b24f540c16ec
+    xudp: true
+    packet-encoding: xudp
+    servername: i.s-microsoft.com
   - client-fingerprint: chrome
     encryption: mlkem768x25519plus.native.0rtt.NIwKhRNMfYego7EKy162SnQMyl-fqOPGeowVAxQKhF4
-    name: 🇩🇪DE_2|1.1MB/s
+    name: 🇩🇪DE_1|1.0MB/s
     network: ws
     port: 443
     server: bsay.de
@@ -62,15 +77,71 @@ proxies:
     ws-opts:
       headers:
         Host: botw.ircloud.space
-        User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
-          Chrome/65.0.3325.181 Safari/537.36
+        User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/68.0.3440.106 Safari/537.36
       path: /ss
     xudp: true
     packet-encoding: xudp
     servername: bsay.de
   - alterId: "0"
     cipher: auto
-    name: 🇮🇹IT_1|2.6MB/s
+    name: 🇳🇱NL_2|1.8MB/s
+    network: tcp
+    port: 1270
+    server: 82.23.165.71
+    skip-cert-verify: false
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    xudp: true
+    packet-encoding: xudp
+    servername: xmfhlpy.com
+  - alterId: "0"
+    cipher: auto
+    name: 🇸🇪SE_1|1.3MB/s
+    network: tcp
+    port: 1270
+    server: 151.247.88.89
+    skip-cert-verify: false
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    xudp: true
+    packet-encoding: xudp
+    servername: xmfhlpy.com
+  - alterId: "0"
+    cipher: auto
+    name: 🇺🇸US_3|1.7MB/s
+    network: tcp
+    port: 1270
+    server: 173.232.182.44
+    skip-cert-verify: false
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    xudp: true
+    packet-encoding: xudp
+    servername: xmfhlpy.com
+  - alterId: "0"
+    cipher: auto
+    name: 🇮🇹IT_2|1.3MB/s
+    network: tcp
+    port: 11371
+    server: 185.164.175.6
+    skip-cert-verify: false
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    xudp: true
+    packet-encoding: xudp
+    servername: xmfhlpy.com
+  - alterId: "0"
+    cipher: auto
+    name: 🇮🇹IT_3|3.0MB/s
     network: tcp
     port: 11371
     server: 202.50.253.141
@@ -82,55 +153,136 @@ proxies:
     xudp: true
     packet-encoding: xudp
     servername: xmfhlpy.com
-  - alterId: 0
+  - alpn:
+      - ""
+    alterId: "0"
     cipher: auto
-    name: 🇰🇷KR_1|2.0MB/s
-    network: tcp
-    port: 9061
-    server: select-kr.ddnskunlun.com
+    name: 🇩🇪DE_2|1.7MB/s
+    network: ws
+    port: 2053
+    server: ger.traffic-tak.ir
     skip-cert-verify: false
     tls: false
     type: vmess
     udp: true
-    uuid: 4fa65799-694e-316b-b2d3-30c793777cbf
+    uuid: 660cff97-4368-42c5-9647-ad510b0d722c
+    ws-opts:
+      headers:
+        Host: ssh.com
+      path: /ssh
     xudp: true
     packet-encoding: xudp
-  - name: 🇭🇰HK_1|3.5MB/s
+  - alterId: 0
+    cipher: auto
+    name: 🇺🇸US_4|1.6MB/s
     network: tcp
-    password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
-    port: 27120
-    server: f01.fzvip1.com
-    skip-cert-verify: true
-    sni: www.biliimg.com
-    type: trojan
+    port: 11371
+    server: 173.232.182.114
+    skip-cert-verify: false
+    tls: true
+    type: vmess
     udp: true
-  - name: 🇬🇧GB_1|1.6MB/s
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    xudp: true
+    packet-encoding: xudp
+    servername: xmfhlpy.com
+  - alterId: 0
+    cipher: auto
+    name: 🇺🇸US_5|1.8MB/s
+    port: 11371
+    server: 173.232.182.114
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    udp: true
+    network: tcp
+    servername: xmfhlpy.com
+  - name: 🇬🇧GB_1|1.3MB/s
     port: 443
     server: 212.102.63.31
     skip-cert-verify: true
     tls: true
     type: http
     udp: true
-  - name: 🇨🇿CZ_1|1.1MB/s
-    password: None
-    port: 9443
-    server: 152.233.16.174
+  - name: 🇨🇿CZ_1|2.1MB/s
+    port: 443
+    server: 185.216.35.66
     skip-cert-verify: true
     tls: true
     type: http
     udp: true
-  - name: 🇩🇪DE_3|1.7MB/s
+    x-toolall-mihomo: true
+  - ip: 172.16.0.2/32
+    ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
+    mtu: 1280
+    name: ❓Other_1|1.0MB/s
+    port: 8742
+    private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
+    public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+    reserved:
+      - 0
+      - 0
+      - 0
+    server: 8.6.112.207
+    type: wireguard
+    udp: true
+  - name: 🇩🇪DE_3|1.6MB/s
+    password: None
+    port: 443
+    server: 149.36.50.1
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 🇩🇪DE_4|2.4MB/s
+    port: 443
+    server: 172.64.69.89
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 🇩🇪DE_5|2.8MB/s
     port: 443
     server: 172.64.68.89
     skip-cert-verify: true
     tls: true
     type: http
     udp: true
+  - name: 🇺🇸US_6|1.4MB/s
+    password: "null"
+    port: 9002
+    server: 138.199.35.220
+    skip-cert-verify: true
+    tls: true
+    type: http
+    username: "null"
+    udp: true
+  - name: 🇺🇸US_7|1.3MB/s|R002-260618
+    port: 9002
+    server: 138.199.35.196
+    skip-cert-verify: true
+    sni: 138.199.35.196
+    sub_tag: R002-260618
+    tls: true
+    type: http
+    udp: true
+    x-toolall-mihomo: true
+  - name: 🇺🇸US_8|1.0MB/s
+    password: ""
+    port: 9002
+    server: 138.199.35.201
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+    username: ""
+    x-toolall-mihomo: true
   - alpn:
       - h3
     auth-str: dongtaiwang.com
     down: "55"
-    name: 🇫🇷FR_2|1.4MB/s
+    name: 🇫🇷FR_1|1.2MB/s
     port: 24667
     server: 62.210.124.132
     skip-cert-verify: true
@@ -139,55 +291,109 @@ proxies:
     up: "11"
     x-toolall-mihomo: true
     udp: true
-  - name: 🇭🇰HK_2|3.5MB/s
-    password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
-    port: 27120
-    server: f01.fzvip1.com
+  - name: 🇪🇨EC_1|1.3MB/s
+    password: ""
+    port: 9443
+    server: 38.165.231.71
     skip-cert-verify: true
-    sni: www.biliimg.com
-    type: trojan
+    tls: true
+    type: http
     udp: true
-    network: tcp
-  - client-fingerprint: chrome
-    name: 🇭🇰HK_3|1.1MB/s
-    password: 2902c46c8493
+    username: ""
+    x-toolall-mihomo: true
+  - alpn:
+      - h3
+    auth-str: dongtaiwang.com
+    down: "55"
+    name: 🇫🇷FR_2|1.4MB/s
+    port: 24667
+    protocol: udp
+    server: 62.210.70.191
+    skip-cert-verify: true
+    type: hysteria
+    up: "11"
+    x-toolall-mihomo: true
+    udp: true
+  - name: 🇺🇸US_9|1.1MB/s
+    password: ""
     port: 443
-    server: ibsdsf.df6h451rh.xin
+    server: 149.88.21.129
     skip-cert-verify: true
-    sni: docs.microsoft.com
-    type: anytls
+    tls: true
+    type: http
     udp: true
+    username: ""
+    x-toolall-mihomo: true
+  - name: 🇬🇷GR_1|1.2MB/s
+    password: ""
+    port: 443
+    server: 149.22.85.78
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+    username: ""
+    x-toolall-mihomo: true
+  - client-fingerprint: chrome
+    grpc-opts:
+      grpc-service-name: 204adda7e3da
+    name: 🇳🇱NL_3|1.7MB/s
+    network: grpc
+    port: 443
+    reality-opts:
+      public-key: PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU
+      short-id: "d3bd772514c87d28"
+    server: 717252g.nl8.h1clayd.click
+    skip-cert-verify: false
+    tls: true
+    type: vless
+    udp: true
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    x-toolall-mihomo: true
+    servername: 717252g.nl8.h1clayd.click
+  - client-fingerprint: qq
+    encryption: none
+    name: 🇳🇱NL_4|1.6MB/s
+    network: xhttp
+    port: 443
+    reality-opts:
+      public-key: jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q
+      short-id: "2d2598d60447a967"
+    server: e60833x.nl7.h1clayd.click
+    tls: true
+    type: vless
+    udp: true
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    xhttp-opts:
+      mode: auto
+      path: /d20896a4ce30
+    xudp: true
+    packet-encoding: xudp
+    servername: e60833x.nl7.h1clayd.click
+  - client-fingerprint: ios
+    encryption: none
+    name: 🇳🇱NL_5|1.2MB/s
+    network: xhttp
+    port: 443
+    reality-opts:
+      public-key: dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw
+      short-id: "7b2b1a14a6e0630d"
+    server: fc82dfx.nl8.h1clayd.click
+    tls: true
+    type: vless
+    udp: true
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    xhttp-opts:
+      mode: auto
+      path: /0616f2d729aa
+    xudp: true
+    packet-encoding: xudp
+    servername: fc82dfx.nl8.h1clayd.click
   - alpn:
       - h3
     auth-str: dongtaiwang.com
     down: 55 Mbps
-    name: 🇺🇸US_3|1.3MB/s
-    port: 25673
-    protocol: udp
-    server: 137.175.82.41
-    skip-cert-verify: true
-    sni: bing.com
-    type: hysteria
-    up: 11 Mbps
-    udp: true
-  - alpn:
-      - h3
-    auth-str: dongtaiwang.com
-    down: 55 Mbps
-    name: 🇺🇸US_4|1.3MB/s
-    port: 25672
-    protocol: udp
-    server: 137.175.82.41
-    skip-cert-verify: true
-    sni: bing.com
-    type: hysteria
-    up: 11 Mbps
-    udp: true
-  - alpn:
-      - h3
-    auth-str: dongtaiwang.com
-    down: 55 Mbps
-    name: 🇺🇸US_5|1.2MB/s
+    name: 🇺🇸US_10|1.5MB/s
     port: 45678
     protocol: udp
     server: 137.175.82.41
@@ -200,7 +406,7 @@ proxies:
       - h3
     auth-str: dongtaiwang.com
     down: 55 Mbps
-    name: 🇺🇸US_6|1.6MB/s
+    name: 🇺🇸US_11|1005KB/s
     port: 25671
     protocol: udp
     server: 137.175.82.41
@@ -210,81 +416,72 @@ proxies:
     up: 11 Mbps
     udp: true
   - ip: 172.16.0.2/32
+    mtu: 1280
+    name: 🇨🇳CN_1|1.9MB/s
+    port: 500
+    presharedkey: ""
+    private-key: cMxekgAnVSNb+rgOySV+74ogaJhqpJtShZaECZCY6k4=
+    public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+    reserved:
+      - 236
+      - 210
+      - 245
+    server: 162.159.192.1
+    type: wireguard
+    udp: true
+  - ip: 172.16.0.2/32
     ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
     mtu: 1280
-    name: 🇨🇳CN_1|1.5MB/s
-    port: 908
+    name: 🇨🇳CN_2|1.4MB/s
+    port: 928
     private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
     public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
     reserved:
       - 0
       - 0
       - 0
-    server: 8.6.112.58
+    server: 8.6.112.23
     type: wireguard
     udp: true
   - ip: 172.16.0.2/32
     keepalive: "5"
     mtu: 1280
-    name: ❓Other_1|2.0MB/s
+    name: 🇨🇳CN_3|1.0MB/s
     persistent-keepalive: "5"
-    port: 500
-    private-key: SLQM1iGPVovYSVkSPiyHJo7for5BfVoXBdhB+mPFxUE=
+    port: 2408
+    private-key: GGdi0j+S7ypUOCm+Rj/h5R3ifRHRyQHcKkK8rZeE+Ho=
     public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
     reserved:
-      - 220
-      - 50
-      - 126
-    server: 162.159.192.5
+      - 247
+      - 153
+      - 203
+    server: 162.159.192.6
     type: wireguard
     udp: true
     wnoise: quic
     wnoisecount: "5"
     wnoisedelay: "5"
     wpayloadsize: 40-90
-  - alterId: "0"
-    cipher: auto
-    name: 🇺🇸US_7|3.2MB/s
-    network: tcp
-    port: 1270
-    server: 173.232.182.44
-    skip-cert-verify: false
-    tls: true
-    type: vmess
+  - ip: 172.16.0.2/32
+    keepalive: "5"
+    mtu: 1280
+    name: 🇨🇳CN_4|1.3MB/s
+    persistent-keepalive: "5"
+    port: 2408
+    private-key: iP43+YO4O28eA8W6YRhSasNI0fggDS6efGoSL4AAIU4=
+    public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+    reserved:
+      - 213
+      - 69
+      - 137
+    server: 162.159.192.3
+    type: wireguard
     udp: true
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    xudp: true
-    packet-encoding: xudp
-    servername: xmfhlpy.com
-  - alterId: "0"
-    cipher: auto
-    name: 🇧🇪BE_1|1.0MB/s
-    network: tcp
-    port: 1270
-    server: 82.152.192.45
-    skip-cert-verify: false
-    tls: true
-    type: vmess
-    udp: true
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    xudp: true
-    packet-encoding: xudp
-    servername: xmfhlpy.com
-  - alterId: "0"
-    cipher: auto
-    name: 🇳🇱NL_1|1.4MB/s
-    network: tcp
-    port: 1270
-    server: 82.23.165.71
-    skip-cert-verify: false
-    tls: true
-    type: vmess
-    udp: true
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    xudp: true
-    packet-encoding: xudp
-    servername: xmfhlpy.com
-  - name: 🇬🇧GB_2|1.4MB/s
+    wnoise: quic
+    wnoisecount: "5"
+    wnoisedelay: "5"
+    wpayloadsize: 40-90
+  - name: 🇬🇧GB_2|1.9MB/s
     password: ""
     port: 8443
     server: 77.221.136.60
