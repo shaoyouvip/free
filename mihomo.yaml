@@ -1,20 +1,27 @@
 proxies:
-  - name: 🇯🇵JP_1|5.1MB/s
+  - client-fingerprint: chrome
+    name: 🇩🇪DE_1|1.9MB/s
+    password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+    port: 20003
+    server: sclass-c2.catcat321.com
+    servername: sclass-c2.catcat321.com
+    skip-cert-verify: true
+    type: trojan
+    udp: true
+    network: tcp
+    sni: sclass-c2.catcat321.com
+  - name: 🇯🇵JP_1|4.9MB/s
     port: 443
     server: 18.182.134.122
     skip-cert-verify: true
     tls: true
     type: http
     udp: true
-  - name: 🇹🇼TW_1|1.9MB/s
-    password: exaxgqkKkd0TAMrCxeonWg==
-    port: 1443
-    server: twmoon1-cdn-route.couldflare-cdn.com
-    tls: true
-    type: http
+  - name: 🇰🇷KR_1|1.5MB/s
+    port: 1080
+    server: 183.106.215.208
+    type: socks5
     udp: true
-    username: mrwdfNTD8M79LCukCieldrqZWqs=
-    sni: twmoon1-cdn-route.couldflare-cdn.com
 proxy-groups:
   - name: 🚀 节点选择
     type: select
