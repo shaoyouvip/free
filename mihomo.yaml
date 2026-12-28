@@ -1,12 +1,38 @@
 proxies:
-  - name: 🇯🇵JP_1|5.2MB/s
+  - auth: capadm541bb988:fWmRfOcUWJW7wS1SGhbAI1wv
+    name: 🇩🇪DE_1|2.7MB/s
+    obfs: salamander
+    obfs-password: 3EVwb0oCVHdstdqF
+    password: capadm541bb988:fWmRfOcUWJW7wS1SGhbAI1wv
+    port: 8444
+    server: 89.163.239.238
+    skip-cert-verify: true
+    sni: vpn.local
+    type: hysteria2
+    udp: true
+  - alpn:
+      - h3
+    auth: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+    down: 200
+    name: 🇳🇱NL_1|1.9MB/s
+    obfs: salamander
+    obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
+    password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+    port: 47751
+    server: 172.233.38.94
+    skip-cert-verify: true
+    sni: api.push.apple.com
+    type: hysteria2
+    udp: true
+    up: 100
+  - name: 🇯🇵JP_1|3.6MB/s
     port: 443
     server: 18.182.134.122
     skip-cert-verify: true
     tls: true
     type: http
     udp: true
-  - name: 🇨🇦CA_1|1.6MB/s
+  - name: 🇨🇦CA_1|1.4MB/s
     obfs: salamander
     obfs-password: KCxd7iT2uwrrWvLM
     password: capadm0121188a:7GwCxrA3X6hhmf5ivbcHqNUl
@@ -17,21 +43,49 @@ proxies:
     type: hysteria2
     x-toolall-mihomo: true
     udp: true
-  - down: ""
-    fingerprint: ""
-    name: 🇳🇱NL_1|1.7MB/s
-    obfs: salamander
-    obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
-    password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
-    port: 47751
-    server: 172.235.164.147
+  - name: 🇺🇸US_1|1.3MB/s|R002-260618
+    port: 9443
+    server: 149.102.227.91
     skip-cert-verify: true
-    sni: api.push.apple.com
-    type: hysteria2
-    up: ""
+    sub_tag: R002-260618
+    tls: true
+    type: http
+    udp: true
+    x-toolall-mihomo: true
+  - alpn:
+      - h2
+    client-fingerprint: firefox
+    encryption: none
+    name: 🇧🇾BY_1|1.1MB/s
+    network: xhttp
+    port: 443
+    server: 134.17.14.102
+    tls: true
+    type: vless
+    udp: true
+    uuid: 8d562809-fcba-4612-a8bb-e5e008c36112
+    xhttp-opts:
+      mode: stream-one
+      path: /api/v2/upload/8a3f1c5be24d2854
+      reuse-settings:
+        h-keep-alive-period: 45
+        h-max-request-times: 1200-1800
+        h-max-reusable-secs: 3600-6000
+        max-connections: "2"
+    xudp: true
+    packet-encoding: xudp
+    servername: byw-3.avito.business
+  - name: 🇬🇧GB_1|2.1MB/s
+    password: ""
+    port: 9443
+    server: 37.221.113.162
+    skip-cert-verify: true
+    tls: true
+    type: http
+    username: ""
     udp: true
   - client-fingerprint: chrome
-    name: 🇭🇰HK_1|3.4MB/s
+    name: 🇭🇰HK_1|1.4MB/s
     network: tcp
     port: 443
     reality-opts:
