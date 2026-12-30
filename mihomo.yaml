@@ -1,9 +1,81 @@
 proxies:
+  - encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
+    http-opts:
+      headers:
+        Host:
+          - tgju.org
+      method: GET
+      path:
+        - /api/v1/stream
+    name: 🇩🇪DE_1|2.2MB/s
+    network: http
+    port: 80
+    server: grs2.camellora1.ir
+    tls: false
+    type: vless
+    udp: true
+    uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
+  - alpn:
+      - h2
+    client-fingerprint: chrome
+    name: 🇫🇷FR_1|1.1MB/s
+    network: xhttp
+    port: 8443
+    server: drdrqex.omegagr.online
+    tls: true
+    type: vless
+    udp: true
+    uuid: 2a7a9fe2-6cb0-4b64-9700-e8bcc557a88e
+    xhttp-opts:
+      host: drdrqex.omegagr.online
+      mode: stream-up
+      path: /orbit/23eeb53b95f6d87647c427f667c60530
+    servername: drdrqex.omegagr.online
+  - alterId: "0"
+    cipher: auto
+    name: 🇮🇹IT_1|1.1MB/s
+    network: tcp
+    port: 11371
+    server: 185.164.175.33
+    skip-cert-verify: false
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    xudp: true
+    packet-encoding: xudp
+    servername: xmfhlpy.com
+  - name: 🇺🇸US_1|1.4MB/s|R002-260618
+    port: 443
+    server: 68.235.56.59
+    skip-cert-verify: true
+    sub_tag: R002-260618
+    tls: true
+    type: http
+    udp: true
+    x-toolall-mihomo: true
+  - name: 🇩🇪DE_2|3.3MB/s
+    password: "null"
+    port: 443
+    server: 172.64.69.89
+    skip-cert-verify: true
+    tls: true
+    type: http
+    username: "null"
+    udp: true
+  - name: 🇩🇪DE_3|1.4MB/s
+    port: 443
+    server: 172.64.69.89
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
   - alpn:
       - h2
       - http/1.1
     client-fingerprint: firefox
-    name: 🇪🇪EE_1|1.4MB/s
+    encryption: none
+    name: 🇪🇪EE_1|1.1MB/s
     network: xhttp
     port: 443
     server: brba.onlinevsegda.com
@@ -25,45 +97,68 @@ proxies:
       uplink-data-placement: header
       uplink-http-method: GET
       x-padding-bytes: 100-1000
+    xudp: true
+    packet-encoding: xudp
     servername: brba.onlinevsegda.com
-  - name: 🇩🇪DE_1|1.4MB/s
+  - name: 🇹🇼TW_1|1.1MB/s
+    password: exaxgqkKkd0TAMrCxeonWg==
+    port: 1443
+    server: twmoon1-cdn-route.couldflare-cdn.com
+    skip-cert-verify: false
+    sni: twmoon1-cdn-route.couldflare-cdn.com
+    tls: true
+    type: http
+    username: mrwdfNTD8M79LCukCieldrqZWqs=
+    udp: true
+  - name: 🇯🇵JP_1|4.9MB/s
     port: 443
-    server: 172.64.69.89
+    server: 18.182.134.122
     skip-cert-verify: true
     tls: true
     type: http
     udp: true
-  - name: 🇩🇪DE_2|1.0MB/s
+  - name: 🇩🇪DE_4|1.0MB/s|K001-260618
+    password: "null"
     port: 443
     server: 172.64.68.89
     skip-cert-verify: true
+    sub_tag: K001-260618
     tls: true
     type: http
     udp: true
-  - cipher: chacha20-ietf-poly1305
-    name: 🇭🇰HK_1|1.1MB/s
-    password: lengyue!
-    port: 8313
-    server: vpn.ruby-chatgpt.cn
-    type: ss
-    udp: true
+    username: "null"
     x-toolall-mihomo: true
-  - cipher: chacha20-ietf-poly1305
-    name: 🇭🇰HK_2|1.9MB/s
-    password: FZh5icSzB5JbuesNccpBP7LL
-    port: 8388
-    server: vpn.ruby-chatgpt.cn
-    type: ss
-    udp: true
+  - name: 🇨🇦CA_1|1.0MB/s
+    obfs: salamander
+    obfs-password: KCxd7iT2uwrrWvLM
+    password: capadm0121188a:7GwCxrA3X6hhmf5ivbcHqNUl
+    port: 8445
+    server: 66.70.179.198
+    skip-cert-verify: true
+    sni: vpn.local
+    type: hysteria2
     x-toolall-mihomo: true
+    udp: true
+  - name: 🇨🇦CA_2|1.4MB/s
+    obfs: salamander
+    obfs-password: KCxd7iT2uwrrWvLM
+    password: capadm0121188a:7GwCxrA3X6hhmf5ivbcHqNUl
+    port: 8444
+    server: 66.70.179.198
+    servername: vpn.local
+    skip-cert-verify: true
+    sni: vpn.local
+    type: hysteria2
+    x-toolall-mihomo: true
+    udp: true
   - down: ""
     fingerprint: ""
-    name: 🇮🇹IT_1|1.4MB/s
+    name: 🇮🇹IT_2|1.4MB/s
     obfs: salamander
     obfs-password: 38db7215428a2328ac66f512b3782c7d
     password: 28b48446ccb714a831ed40b9dbd845e9
     port: 52446
-    server: 104.105.95.80
+    server: 172.238.225.199
     skip-cert-verify: true
     sni: api.push.apple.com
     type: hysteria2
@@ -71,12 +166,12 @@ proxies:
     udp: true
   - down: ""
     fingerprint: ""
-    name: 🇳🇱NL_1|2.2MB/s
+    name: 🇳🇱NL_1|1.7MB/s
     obfs: salamander
     obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
     password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
     port: 47751
-    server: 172.239.240.66
+    server: 172.239.238.54
     skip-cert-verify: true
     sni: api.push.apple.com
     type: hysteria2
