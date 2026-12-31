@@ -1,32 +1,65 @@
 proxies:
+  - encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
+    http-opts:
+      headers:
+        Host:
+          - tgju.org
+      method: GET
+      path:
+        - /api/v1/stream
+    name: 🇩🇪DE_1|1.1MB/s
+    network: http
+    port: 80
+    server: grs3.camellora1.ir
+    tls: false
+    type: vless
+    udp: true
+    uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
   - alpn:
       - h3
     auth-str: dongtaiwang.com
     auth_str: dongtaiwang.com
-    down: 20
-    name: 🇺🇸US_1|1.0MB/s
-    port: 35678
+    down: 55
+    name: 🇫🇷FR_1|1.1MB/s
+    port: 24667
     protocol: udp
-    server: 204.202.24.21
+    server: 62.210.70.191
     skip-cert-verify: true
     type: hysteria
     udp: true
-    up: 20
-  - cipher: 2022-blake3-chacha20-poly1305
-    name: 🇩🇪DE_1|1.1MB/s
-    password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-    port: 443
-    server: 51.44.165.15
-    type: ss
-    udp: true
-  - name: 🇩🇪DE_2|1.6MB/s
-    port: 443
-    server: 172.64.69.89
-    skip-cert-verify: true
+    up: 11
+  - client-fingerprint: random
+    flow: xtls-rprx-vision
+    name: 🇳🇱NL_1|1.3MB/s
+    network: tcp
+    port: 52014
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: "d4b7e8c1a9f2b3e5"
+    server: 95.155.131.160
     tls: true
-    type: http
+    type: vless
     udp: true
-  - name: 🇹🇼TW_1|3.4MB/s
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    servername: cloudflare.com
+  - client-fingerprint: firefox
+    encryption: none
+    flow: xtls-rprx-vision
+    name: 🇵🇱PL_1|3.0MB/s
+    network: tcp
+    port: 443
+    reality-opts:
+      public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
+      short-id: "58b281371fb21d07"
+    server: 177.202.71.170
+    tls: true
+    type: vless
+    udp: true
+    uuid: 06285b43-b428-4512-9e49-715154406d4a
+    xudp: true
+    packet-encoding: xudp
+    servername: plcdn-a1.msemse.ru
+  - name: 🇹🇼TW_1|2.5MB/s
     password: exaxgqkKkd0TAMrCxeonWg==
     port: 1443
     server: twmoon1-cdn-route.couldflare-cdn.com
@@ -35,48 +68,131 @@ proxies:
     username: mrwdfNTD8M79LCukCieldrqZWqs=
     udp: true
     sni: twmoon1-cdn-route.couldflare-cdn.com
-  - name: 🇩🇪DE_3|1.3MB/s|K001-260618
-    password: "null"
+  - name: 🇩🇪DE_2|1.5MB/s
     port: 443
     server: 172.64.68.89
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 🇹🇼TW_2|2.4MB/s
+    password: exaxgqkKkd0TAMrCxeonWg==
+    port: 1443
+    server: twmoon1-cdn-route.couldflare-cdn.com
+    skip-cert-verify: false
+    sni: twmoon1-cdn-route.couldflare-cdn.com
+    tls: true
+    type: http
+    username: mrwdfNTD8M79LCukCieldrqZWqs=
+    udp: true
+  - name: 🇧🇪BE_1|1.0MB/s
+    port: 443
+    server: 146.70.123.98
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+    x-toolall-mihomo: true
+  - name: 🇩🇪DE_3|1.1MB/s
+    password: "null"
+    port: 443
+    server: 172.64.69.89
+    skip-cert-verify: true
+    tls: true
+    type: http
+    username: "null"
+    udp: true
+  - name: 🇺🇸US_1|1019KB/s|K001-260618
+    password: ""
+    port: 443
+    server: 167.88.60.242
     skip-cert-verify: true
     sub_tag: K001-260618
     tls: true
     type: http
     udp: true
-    username: "null"
+    username: ""
     x-toolall-mihomo: true
   - alpn:
       - h3
-    auth-str: dongtaiwang.com
+    auth_str: dongtaiwang.com
     down: "20"
     name: 🇺🇸US_2|1.2MB/s
-    password: dongtaiwang.com
+    obfs: ""
     port: 35678
+    protocol: ""
     server: 204.202.24.21
-    servername: www.bing.com
     skip-cert-verify: true
     sni: www.bing.com
     type: hysteria
     up: "20"
-    x-toolall-mihomo: true
     udp: true
+    auth-str: dongtaiwang.com
+  - encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
+    http-opts:
+      headers:
+        Host:
+          - tgju.org
+      path:
+        - /api/v1/stream
+    name: 🇩🇪DE_4|2.8MB/s
+    network: http
+    packet-encoding: none
+    port: 80
+    server: grs3.camellora1.ir
+    type: vless
+    udp: true
+    uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
+    servername: grs3.camellora1.ir
   - alpn:
       - h3
     auth-str: dongtaiwang.com
-    down: "20"
-    name: 🇺🇸US_3|1.1MB/s
-    port: 35678
-    server: 204.202.24.22
+    down: 55 Mbps
+    name: 🇫🇷FR_2|1.1MB/s
+    port: 36699
+    protocol: udp
+    server: 163.172.117.163
     skip-cert-verify: true
+    sni: bing.com
     type: hysteria
-    up: "20"
-    x-toolall-mihomo: true
+    up: 11 Mbps
     udp: true
-  - name: 🇲🇰MK_1|1.0MB/s
+  - cipher: 2022-blake3-chacha20-poly1305
+    name: 🇩🇪DE_5|1.0MB/s
+    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+    port: 443
+    server: 18.185.16.36
+    type: ss
+    udp: true
+  - cipher: 2022-blake3-chacha20-poly1305
+    name: 🇩🇪DE_6|1.5MB/s
+    password: /8uKX0IjXwPx5O2wY7noT+JBjLDFIvNOSPQJVjZJJGM=
+    port: 443
+    server: 52.209.66.43
+    type: ss
+    udp: true
+  - name: 🇨🇿CZ_1|1.0MB/s
+    password: ""
+    port: 443
+    server: 185.216.35.130
+    skip-cert-verify: true
+    tls: true
+    type: http
+    username: ""
+    udp: true
+  - name: 🇺🇸US_3|2.4MB/s
     password: ""
     port: 9443
-    server: 203.12.28.34
+    server: 154.47.25.78
+    skip-cert-verify: true
+    tls: true
+    type: http
+    username: ""
+    udp: true
+  - name: 🇵🇱PL_2|1.1MB/s
+    password: ""
+    port: 443
+    server: 37.120.156.34
     skip-cert-verify: true
     tls: true
     type: http
