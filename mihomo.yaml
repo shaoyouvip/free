@@ -4,48 +4,142 @@ proxies:
     auth-str: dongtaiwang.com
     auth_str: dongtaiwang.com
     down: 55
-    name: 🇫🇷FR_1|1.2MB/s
-    port: 36699
+    name: 🇫🇷FR_1|2.4MB/s
+    port: 24667
     protocol: udp
-    server: 163.172.117.163
+    server: 62.210.70.191
     skip-cert-verify: true
     type: hysteria
+    udp: true
     up: 11
+  - client-fingerprint: random
+    flow: xtls-rprx-vision
+    name: 🇳🇱NL_1|3.5MB/s
+    network: tcp
+    port: 52014
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: "d4b7e8c1a9f2b3e5"
+    server: 95.155.131.160
+    tls: true
+    type: vless
     udp: true
-  - name: 🇧🇪BE_1|1.0MB/s
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    servername: cloudflare.com
+  - client-fingerprint: chrome
+    name: 🇳🇱NL_2|1.2MB/s
+    network: xhttp
     port: 443
-    server: 146.70.123.98
+    reality-opts:
+      public-key: 7eBcYafWQgihIs2N94IwsLESV3GKZvS-ODPduBx5mAM
+      short-id: "b89bbfb5ea84da89"
+    server: 50.7.41.78
+    tls: true
+    type: vless
+    udp: true
+    uuid: b8268b48-dc57-44b7-9c27-c1baa65329af
+    xhttp-opts:
+      host: cloudflarestatus.com
+      path: /account/verify
+    servername: cloudflarestatus.com
+  - alpn:
+      - h3
+    auth-str: dongtaiwang.com
+    auth_str: dongtaiwang.com
+    down: 50
+    name: 🇺🇸US_1|1.2MB/s
+    port: 25673
+    protocol: udp
+    server: 137.175.82.41
+    skip-cert-verify: true
+    type: hysteria
+    udp: true
+    up: 10
+  - alpn:
+      - h3
+    auth-str: dongtaiwang.com
+    auth_str: dongtaiwang.com
+    down: 55
+    name: 🇺🇸US_2|1.3MB/s
+    port: 25672
+    protocol: udp
+    server: 137.175.82.43
+    skip-cert-verify: true
+    type: hysteria
+    udp: true
+    up: 11
+  - alpn:
+      - h3
+    auth-str: dongtaiwang.com
+    auth_str: dongtaiwang.com
+    down: 55
+    name: 🇺🇸US_3|1.2MB/s
+    port: 20022
+    protocol: udp
+    server: 137.175.82.44
+    skip-cert-verify: true
+    type: hysteria
+    udp: true
+    up: 11
+  - alpn:
+      - h3
+    auth-str: dongtaiwang.com
+    auth_str: dongtaiwang.com
+    down: 55
+    name: 🇺🇸US_4|1.1MB/s
+    port: 25671
+    protocol: udp
+    server: 137.175.82.41
+    skip-cert-verify: true
+    type: hysteria
+    udp: true
+    up: 11
+  - cipher: chacha20-ietf-poly1305
+    name: ❓Other_1|3.4MB/s
+    password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
+    port: 443
+    server: 130.78.27.172
+    type: ss
+    udp: true
+  - alpn:
+      - h3
+    auth-str: dongtaiwang.com
+    down: 55 Mbps
+    name: 🇫🇷FR_2|1.2MB/s
+    port: 33221
+    protocol: udp
+    server: 62.210.70.191
+    skip-cert-verify: true
+    sni: bing.com
+    type: hysteria
+    up: 11 Mbps
+    udp: true
+  - name: 🇳🇱NL_3|1.4MB/s
+    port: 23856
+    server: 51.159.225.196
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 🇺🇸US_5|2.8MB/s
+    port: 9002
+    server: 138.199.35.199
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 🇬🇷GR_1|1.7MB/s
+    port: 443
+    server: 149.22.85.65
     skip-cert-verify: true
     tls: true
     type: http
     udp: true
     x-toolall-mihomo: true
-  - name: 🇩🇪DE_1|1.1MB/s
-    password: "null"
+  - name: 🇺🇸US_6|2.9MB/s
     port: 443
-    server: 172.64.69.89
+    server: 104.168.83.114
     skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-    username: "null"
-    x-toolall-mihomo: true
-  - name: 🇩🇪DE_2|1.3MB/s|K001-260618
-    password: "null"
-    port: 443
-    server: 172.64.68.89
-    skip-cert-verify: true
-    sub_tag: K001-260618
-    tls: true
-    type: http
-    udp: true
-    username: "null"
-    x-toolall-mihomo: true
-  - name: 🇺🇸US_1|2.6MB/s|K001-260618
-    port: 443
-    server: 167.88.60.242
-    skip-cert-verify: true
-    sub_tag: K001-260618
     tls: true
     type: http
     udp: true
@@ -54,7 +148,7 @@ proxies:
       - h3
     auth-str: dongtaiwang.com
     down: "20"
-    name: 🇺🇸US_2|1.2MB/s
+    name: 🇺🇸US_7|1.2MB/s
     port: 35678
     server: 204.202.24.22
     skip-cert-verify: true
@@ -62,16 +156,409 @@ proxies:
     up: "20"
     x-toolall-mihomo: true
     udp: true
-  - name: 🇲🇰MK_1|1.1MB/s
-    port: 9443
-    server: 203.12.28.34
+  - name: 🇳🇱NL_4|4.6MB/s
+    port: 443
+    server: 5.255.118.82
     skip-cert-verify: true
     tls: true
     type: http
     udp: true
-  - name: 🇳🇱NL_1|2.1MB/s
-    port: 9443
-    server: 149.36.51.161
+  - name: 🇺🇸US_8|2.7MB/s
+    port: 443
+    server: 45.33.55.200
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 🇩🇪DE_1|1.6MB/s
+    port: 443
+    server: 213.109.163.119
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 🇩🇪DE_2|2.9MB/s
+    port: 9002
+    server: 158.173.154.4
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 🇩🇪DE_3|1.1MB/s
+    password: None
+    port: 9002
+    server: 158.173.154.4
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 🇫🇷FR_3|3.5MB/s
+    port: 443
+    server: 82.66.235.221
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 🇫🇷FR_4|3.3MB/s
+    password: 0720c874-35e8-11ef-aa88-f23c913c8d2b
+    port: 443
+    server: 12587198-tcxds0-tdq4vj-1l0qa.fr.oshuawei.com
+    tls: true
+    type: http
+    udp: true
+    username: 0720c874-35e8-11ef-aa88-f23c913c8d2b
+    sni: 12587198-tcxds0-tdq4vj-1l0qa.fr.oshuawei.com
+  - name: 🇳🇱NL_5|3.0MB/s
+    password: "null"
+    port: 9002
+    server: 84.17.47.125
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+    username: "null"
+  - name: 🇳🇱NL_6|2.0MB/s
+    password: None
+    port: 9002
+    server: 84.17.47.123
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 🇳🇱NL_7|3.9MB/s
+    password: "null"
+    port: 9002
+    server: 84.17.47.123
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+    username: "null"
+  - name: 🇳🇱NL_8|1.9MB/s
+    port: 9002
+    server: 84.17.47.150
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 🇳🇱NL_9|3.1MB/s
+    password: "null"
+    port: 9002
+    server: 84.17.47.150
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+    username: "null"
+  - name: 🇳🇱NL_10|3.5MB/s
+    port: 9002
+    server: 84.17.47.126
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 🇷🇴RO_1|1.3MB/s
+    port: 9002
+    server: 193.176.84.35
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 🇷🇴RO_2|1.0MB/s
+    port: 9002
+    server: 193.176.84.26
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 🇷🇴RO_3|2.2MB/s
+    password: None
+    port: 9002
+    server: 193.176.84.37
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 🇷🇴RO_4|1.1MB/s
+    password: None
+    port: 9002
+    server: 193.176.84.34
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 🇷🇴RO_5|2.1MB/s
+    password: None
+    port: 9002
+    server: 193.176.84.32
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 🇷🇴RO_6|3.3MB/s
+    password: None
+    port: 9002
+    server: 193.176.84.30
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 🇷🇴RO_7|3.3MB/s
+    port: 9002
+    server: 193.176.84.36
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 🇷🇴RO_8|1.1MB/s
+    port: 9002
+    server: 193.176.84.29
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 🇷🇴RO_9|2.5MB/s
+    password: None
+    port: 9002
+    server: 193.176.84.22
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 🇸🇬SG_1|1.6MB/s
+    port: 443
+    server: 185.250.38.135
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 🇺🇸US_9|2.0MB/s
+    port: 9002
+    server: 138.199.35.212
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 🇺🇸US_10|3.2MB/s
+    password: "null"
+    port: 9002
+    server: 138.199.35.208
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+    username: "null"
+  - name: 🇺🇸US_11|2.8MB/s
+    port: 443
+    server: 23.133.176.14
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 🇺🇸US_12|1.8MB/s
+    password: "null"
+    port: 9002
+    server: 138.199.35.211
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+    username: "null"
+  - name: 🇺🇸US_13|2.9MB/s
+    password: None
+    port: 9002
+    server: 138.199.35.217
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+    username: "null"
+  - name: 🇺🇸US_14|3.1MB/s
+    password: None
+    port: 9002
+    server: 138.199.35.200
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 🇺🇸US_15|2.3MB/s
+    password: None
+    port: 9002
+    server: 138.199.35.207
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 🇺🇸US_16|1.7MB/s
+    password: None
+    port: 9002
+    server: 138.199.35.215
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 🇺🇸US_17|1.8MB/s
+    password: "null"
+    port: 9002
+    server: 138.199.35.212
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+    username: "null"
+  - name: 🇺🇸US_18|2.4MB/s
+    password: "null"
+    port: 9002
+    server: 138.199.35.214
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+    username: "null"
+  - name: 🇺🇸US_19|3.0MB/s
+    port: 9002
+    server: 138.199.35.202
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 🇺🇸US_20|2.5MB/s
+    password: "null"
+    port: 9002
+    server: 138.199.35.206
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+    username: "null"
+  - name: 🇺🇸US_21|1.9MB/s
+    password: "null"
+    port: 9002
+    server: 138.199.35.216
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+    username: "null"
+  - name: 🇺🇸US_22|2.0MB/s
+    password: None
+    port: 9002
+    server: 138.199.35.199
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 🇺🇸US_23|3.2MB/s
+    password: None
+    port: 9002
+    server: 138.199.35.214
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 🇺🇸US_24|3.2MB/s
+    port: 9002
+    server: 138.199.35.215
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 🇺🇸US_25|3.2MB/s
+    port: 9002
+    server: 138.199.35.200
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 🇺🇸US_26|1.7MB/s
+    port: 9002
+    server: 138.199.35.196
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 🇺🇸US_27|3.7MB/s
+    password: None
+    port: 9002
+    server: 138.199.35.196
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 🇺🇸US_28|3.2MB/s
+    port: 9002
+    server: 138.199.35.213
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 🇺🇸US_29|2.3MB/s
+    password: None
+    port: 9002
+    server: 138.199.35.218
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 🇺🇸US_30|2.9MB/s
+    port: 9002
+    server: 138.199.35.195
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 🇺🇸US_31|3.2MB/s
+    password: "null"
+    port: 9002
+    server: 138.199.35.218
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+    username: "null"
+  - name: 🇺🇸US_32|3.0MB/s
+    password: "null"
+    port: 9002
+    server: 138.199.35.195
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+    username: "null"
+  - name: 🇺🇸US_33|2.3MB/s
+    password: None
+    port: 9002
+    server: 138.199.35.210
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 🇺🇸US_34|3.0MB/s
+    password: None
+    port: 9002
+    server: 138.199.35.204
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 🇺🇸US_35|2.5MB/s
+    password: None
+    port: 9002
+    server: 138.199.35.213
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 🇺🇸US_36|3.0MB/s
+    port: 443
+    server: 64.98.50.100
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 🇺🇸US_37|1.9MB/s
+    port: 9002
+    server: 138.199.35.198
     skip-cert-verify: true
     tls: true
     type: http
@@ -79,8 +566,38 @@ proxies:
   - alpn:
       - h3
     auth-str: dongtaiwang.com
+    down: "55"
+    name: 🇺🇸US_38|1.4MB/s
+    password: dongtaiwang.com
+    port: 25672
+    server: 137.175.82.41
+    servername: bing.com
+    skip-cert-verify: true
+    sni: bing.com
+    type: hysteria
+    up: "11"
+    x-toolall-mihomo: true
+    udp: true
+  - alpn:
+      - h3
+    auth-str: dongtaiwang.com
+    down: "55"
+    name: 🇺🇸US_39|1.2MB/s
+    password: dongtaiwang.com
+    port: 25673
+    server: 137.175.82.41
+    servername: bing.com
+    skip-cert-verify: true
+    sni: bing.com
+    type: hysteria
+    up: "11"
+    x-toolall-mihomo: true
+    udp: true
+  - alpn:
+      - h3
+    auth-str: dongtaiwang.com
     down: "100"
-    name: 🇺🇸US_3|1011KB/s
+    name: 🇺🇸US_40|1.2MB/s
     port: 35678
     protocol: udp
     server: 204.202.24.20
@@ -92,28 +609,250 @@ proxies:
   - alpn:
       - h3
     auth-str: dongtaiwang.com
-    down: "20"
-    name: 🇺🇸US_4|1.0MB/s
+    down: "100"
+    name: 🇺🇸US_41|1.5MB/s
     password: dongtaiwang.com
     port: 35678
-    server: 204.202.24.21
+    server: 204.202.24.20
     servername: www.bing.com
     skip-cert-verify: true
     sni: www.bing.com
     type: hysteria
-    up: "20"
+    up: "100"
     x-toolall-mihomo: true
     udp: true
-  - name: 🇺🇸US_5|3.0MB/s
-    password: 1b609740-eec2-11ef-8543-f23c93136cb3
-    port: 443
-    server: 9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com
-    sni: 9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com
+  - name: 🇺🇸US_42|2.2MB/s|R002-260618
+    password: None
+    port: 9002
+    server: 138.199.35.206
+    skip-cert-verify: true
+    sni: 138.199.35.206
+    sub_tag: R002-260618
     tls: true
     type: http
-    username: 1b609740-eec2-11ef-8543-f23c93136cb3
     udp: true
-  - name: 🇺🇸US_6|3.1MB/s
+    username: "null"
+    x-toolall-mihomo: true
+  - name: 🇺🇸US_43|1.1MB/s|R002-260618
+    password: "null"
+    port: 9002
+    server: 138.199.35.209
+    skip-cert-verify: true
+    sni: 138.199.35.209
+    sub_tag: R002-260618
+    tls: true
+    type: http
+    udp: true
+    username: "null"
+    x-toolall-mihomo: true
+  - name: 🇺🇸US_44|1.6MB/s|R002-260618
+    password: "null"
+    port: 9002
+    server: 138.199.35.217
+    skip-cert-verify: true
+    sni: 138.199.35.217
+    sub_tag: R002-260618
+    tls: true
+    type: http
+    udp: true
+    username: "null"
+    x-toolall-mihomo: true
+  - name: 🇺🇸US_45|2.4MB/s|R002-260618
+    port: 9002
+    server: 138.199.35.196
+    skip-cert-verify: true
+    sni: 138.199.35.196
+    sub_tag: R002-260618
+    tls: true
+    type: http
+    udp: true
+    x-toolall-mihomo: true
+  - name: 🇺🇸US_46|2.4MB/s|R002-260618
+    port: 9002
+    server: 138.199.35.195
+    skip-cert-verify: true
+    sni: 138.199.35.195
+    sub_tag: R002-260618
+    tls: true
+    type: http
+    udp: true
+    x-toolall-mihomo: true
+  - alpn:
+      - h3
+    auth-str: dongtaiwang.com
+    down: "55"
+    name: 🇺🇸US_47|1.3MB/s
+    password: dongtaiwang.com
+    port: 45678
+    server: 137.175.82.41
+    servername: bing.com
+    skip-cert-verify: true
+    sni: bing.com
+    type: hysteria
+    up: "11"
+    x-toolall-mihomo: true
+    udp: true
+  - name: 🇺🇸US_48|2.4MB/s|R002-260618
+    password: "null"
+    port: 443
+    server: 23.133.176.14
+    skip-cert-verify: true
+    sni: 23.133.176.14
+    sub_tag: R002-260618
+    tls: true
+    type: http
+    udp: true
+    username: "null"
+    x-toolall-mihomo: true
+  - name: 🇺🇸US_49|2.9MB/s|R002-260618
+    password: "null"
+    port: 9002
+    server: 138.199.35.214
+    skip-cert-verify: true
+    sni: 138.199.35.214
+    sub_tag: R002-260618
+    tls: true
+    type: http
+    udp: true
+    username: "null"
+    x-toolall-mihomo: true
+  - name: 🇺🇸US_50|3.0MB/s|K001-260618
+    password: "null"
+    port: 443
+    server: 23.133.176.14
+    skip-cert-verify: true
+    sub_tag: K001-260618
+    tls: true
+    type: http
+    udp: true
+    username: "null"
+    x-toolall-mihomo: true
+  - name: 🇳🇱NL_11|2.6MB/s
+    password: ""
+    port: 443
+    server: 149.36.51.129
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+    username: ""
+    x-toolall-mihomo: true
+  - name: 🇺🇸US_51|1.4MB/s
+    password: ""
+    port: 443
+    server: 149.88.21.129
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+    username: ""
+    x-toolall-mihomo: true
+  - name: 🇯🇵JP_1|4.4MB/s
+    password: EGJDy5Kg
+    port: 42000
+    server: 103.248.150.50
+    type: socks5
+    username: paZFN3JA
+    udp: true
+  - name: 🇷🇴RO_10|1.2MB/s
+    port: 9002
+    server: 193.176.84.34
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 🇸🇬SG_2|1.9MB/s
+    password: ""
+    port: 9443
+    server: 149.88.99.209
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+    username: ""
+    x-toolall-mihomo: true
+  - name: 🇹🇭TH_1|1.8MB/s
+    password: VAwyJQX0iKMJiyCw5UVK9wGH
+    port: 42000
+    server: 103.14.164.30
+    type: socks5
+    username: route164JIa2CBPxfy
+    udp: true
+  - alpn:
+      - h3
+    auth-str: dongtaiwang.com
+    down: "55"
+    name: 🇫🇷FR_5|1.3MB/s
+    password: dongtaiwang.com
+    port: 33221
+    server: 62.210.70.191
+    servername: bing.com
+    skip-cert-verify: true
+    sni: bing.com
+    type: hysteria
+    up: "11"
+    x-toolall-mihomo: true
+    udp: true
+  - name: 🇯🇵JP_2|1.8MB/s
+    port: 443
+    server: fan.587475.xyz
+    sni: fan.587475.xyz
+    tls: true
+    type: http
+    udp: true
+  - name: 🇻🇳VN_1|1.8MB/s
+    password: 480w0Yy4
+    port: 62000
+    server: 221.133.22.51
+    type: socks5
+    username: KUs4xRXd
+    udp: true
+  - name: 🇲🇽MX_1|2.5MB/s
+    password: VvUAFi2E
+    port: 62000
+    server: 72.57.228.87
+    type: socks5
+    username: UBXich0K
+    udp: true
+  - alpn:
+      - h3
+    auth_str: dongtaiwang.com
+    down: "20"
+    name: 🇺🇸US_52|1.3MB/s
+    obfs: ""
+    port: 35678
+    protocol: ""
+    server: 204.202.24.21
+    skip-cert-verify: true
+    sni: www.bing.com
+    type: hysteria
+    up: "20"
+    udp: true
+    auth-str: dongtaiwang.com
+  - alterId: 1
+    cipher: auto
+    name: 🇯🇵JP_3|3.8MB/s
+    port: 444
+    server: 7gqt4-g01.jp04-3771-vm0.entry.fr0307a.art
+    skip-cert-verify: true
+    tls: false
+    type: vmess
+    udp: true
+    uuid: 7a6cb59b-fbcd-3f50-b5f2-a2534326c4c8
+    network: tcp
+  - alterId: 1
+    cipher: auto
+    name: 🇯🇵JP_4|4.8MB/s
+    port: 21581
+    server: 01eb6-g01.jp03-7d22-vm0.entry.fr0307a.art
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 7a6cb59b-fbcd-3f50-b5f2-a2534326c4c8
+    network: tcp
+    servername: 01eb6-g01.jp03-7d22-vm0.entry.fr0307a.art
+  - name: 🇺🇸US_53|2.0MB/s
     password: 1b609740-eec2-11ef-8543-f23c93136cb3
     port: 5443
     server: 9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com
@@ -122,15 +861,167 @@ proxies:
     type: http
     username: 1b609740-eec2-11ef-8543-f23c93136cb3
     udp: true
-  - name: 🇹🇼TW_1|2.1MB/s
-    password: exaxgqkKkd0TAMrCxeonWg==
-    port: 1443
-    server: twmoon1-cdn-route.couldflare-cdn.com
+  - alpn:
+      - h2
+      - http/1.1
+    client-fingerprint: firefox
+    encryption: none
+    name: 🇷🇺RU_1|1.8MB/s
+    network: xhttp
+    port: 8444
+    server: 185.126.66.103
+    tls: true
+    type: vless
+    udp: true
+    uuid: 68e18236-7c1d-4649-b7a1-34a530e50b16
+    xhttp-opts:
+      host: ru-366-72e2.tunel-to-russia.site
+      mode: auto
+      path: /xh
+    xudp: true
+    packet-encoding: xudp
+    servername: ru-366-72e2.tunel-to-russia.site
+  - client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    name: 🇳🇱NL_12|2.8MB/s
+    network: tcp
+    port: 52014
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: "d4b7e8c1a9f2b3e5"
+    server: 95.155.131.115
+    tls: true
+    type: vless
+    udp: true
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    xudp: true
+    packet-encoding: xudp
+    servername: cloudflare.com
+  - alpn:
+      - h3
+    client-fingerprint: chrome
+    name: 🇬🇧GB_1|2.4MB/s
+    network: xhttp
+    port: 443
+    server: 18.239.83.25
+    tls: true
+    type: vless
+    udp: true
+    uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+    xhttp-opts:
+      host: uk.marzex-special.sbs
+      mode: packet-up
+      path: /
+    xudp: true
+    packet-encoding: xudp
+    servername: uk.marzex-special.sbs
+  - alpn:
+      - h3
+    client-fingerprint: chrome
+    name: 🇬🇧GB_2|2.4MB/s
+    network: xhttp
+    port: 443
+    server: 18.239.83.49
+    tls: true
+    type: vless
+    udp: true
+    uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+    xhttp-opts:
+      host: uk.marzex-special.sbs
+      mode: packet-up
+      path: /
+    xudp: true
+    packet-encoding: xudp
+    servername: uk.marzex-special.sbs
+  - alpn:
+      - h3
+    client-fingerprint: chrome
+    name: 🇬🇧GB_3|2.1MB/s
+    network: xhttp
+    port: 443
+    server: 18.239.83.34
+    tls: true
+    type: vless
+    udp: true
+    uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+    xhttp-opts:
+      host: uk.marzex-special.sbs
+      mode: packet-up
+      path: /
+    xudp: true
+    packet-encoding: xudp
+    servername: uk.marzex-special.sbs
+  - alpn:
+      - h2
+      - http/1.1
+    client-fingerprint: firefox
+    encryption: none
+    name: 🇩🇪DE_4|4.4MB/s
+    network: xhttp
+    port: 443
+    server: c1f801b9.rasterparcel.tech
+    tls: true
+    type: vless
+    udp: true
+    uuid: 0ced2225-8810-4154-893b-9089368af67d
+    xhttp-opts:
+      mode: auto
+      path: /conv4/stream/d34366ecdd31367d0fc76955c6b8d77c
+      reuse-settings:
+        h-keep-alive-period: 0
+        h-max-request-times: 600-900
+        h-max-reusable-secs: 1800-3000
+        max-connections: "1"
+      x-padding-bytes: 100-1000
+    xudp: true
+    packet-encoding: xudp
+    servername: c1f801b9.rasterparcel.tech
+  - client-fingerprint: chrome
+    encryption: none
+    name: 🇵🇱PL_1|1.1MB/s
+    network: xhttp
+    port: 443
+    reality-opts:
+      public-key: ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM
+      short-id: "466cbc3ae8aac71c"
+    server: 82.41.162.26
+    tls: true
+    type: vless
+    udp: true
+    uuid: 8bb9eb74-b75c-42a5-8679-eec47e8169ec
+    xhttp-opts:
+      host: 19636dx.pl15.hollins.pics
+      mode: auto
+      path: /b8781628721c
+    xudp: true
+    packet-encoding: xudp
+    servername: 19636dx.pl15.hollins.pics
+  - name: 🇫🇷FR_6|3.5MB/s
+    password: ""
+    port: 443
+    server: 141.94.16.250
+    skip-cert-verify: true
+    tls: true
+    type: http
+    username: ""
+    udp: true
+  - name: 🇩🇪DE_5|2.6MB/s
+    password: "null"
+    port: 9002
+    server: 158.173.154.1
+    skip-cert-verify: true
+    tls: true
+    type: http
+    username: "null"
+    udp: true
+  - name: 🇷🇴RO_11|1007KB/s
+    port: 9002
+    server: 193.176.84.33
+    skip-cert-verify: true
+    sni: www.bing.com
     tls: true
     type: http
     udp: true
-    username: mrwdfNTD8M79LCukCieldrqZWqs=
-    sni: twmoon1-cdn-route.couldflare-cdn.com
 proxy-groups:
   - name: 🚀 节点选择
     type: select
