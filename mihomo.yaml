@@ -1,11 +1,136 @@
 proxies:
-  - cipher: chacha20-ietf-poly1305
-    name: 🇳🇱NL_1|1.1MB/s
-    password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
-    port: 443
-    server: 130.78.27.172
-    type: ss
+  - alpn:
+      - h3
+    auth-str: dongtaiwang.com
+    auth_str: dongtaiwang.com
+    down: 55
+    name: 🇫🇷FR_1|1.2MB/s
+    port: 36699
+    protocol: udp
+    server: 163.172.117.163
+    skip-cert-verify: true
+    type: hysteria
+    up: 11
     udp: true
+  - name: 🇧🇪BE_1|1.0MB/s
+    port: 443
+    server: 146.70.123.98
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+    x-toolall-mihomo: true
+  - name: 🇩🇪DE_1|1.1MB/s
+    password: "null"
+    port: 443
+    server: 172.64.69.89
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+    username: "null"
+    x-toolall-mihomo: true
+  - name: 🇩🇪DE_2|1.3MB/s|K001-260618
+    password: "null"
+    port: 443
+    server: 172.64.68.89
+    skip-cert-verify: true
+    sub_tag: K001-260618
+    tls: true
+    type: http
+    udp: true
+    username: "null"
+    x-toolall-mihomo: true
+  - name: 🇺🇸US_1|2.6MB/s|K001-260618
+    port: 443
+    server: 167.88.60.242
+    skip-cert-verify: true
+    sub_tag: K001-260618
+    tls: true
+    type: http
+    udp: true
+    x-toolall-mihomo: true
+  - alpn:
+      - h3
+    auth-str: dongtaiwang.com
+    down: "20"
+    name: 🇺🇸US_2|1.2MB/s
+    port: 35678
+    server: 204.202.24.22
+    skip-cert-verify: true
+    type: hysteria
+    up: "20"
+    x-toolall-mihomo: true
+    udp: true
+  - name: 🇲🇰MK_1|1.1MB/s
+    port: 9443
+    server: 203.12.28.34
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 🇳🇱NL_1|2.1MB/s
+    port: 9443
+    server: 149.36.51.161
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - alpn:
+      - h3
+    auth-str: dongtaiwang.com
+    down: "100"
+    name: 🇺🇸US_3|1011KB/s
+    port: 35678
+    protocol: udp
+    server: 204.202.24.20
+    skip-cert-verify: true
+    type: hysteria
+    up: "100"
+    x-toolall-mihomo: true
+    udp: true
+  - alpn:
+      - h3
+    auth-str: dongtaiwang.com
+    down: "20"
+    name: 🇺🇸US_4|1.0MB/s
+    password: dongtaiwang.com
+    port: 35678
+    server: 204.202.24.21
+    servername: www.bing.com
+    skip-cert-verify: true
+    sni: www.bing.com
+    type: hysteria
+    up: "20"
+    x-toolall-mihomo: true
+    udp: true
+  - name: 🇺🇸US_5|3.0MB/s
+    password: 1b609740-eec2-11ef-8543-f23c93136cb3
+    port: 443
+    server: 9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com
+    sni: 9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com
+    tls: true
+    type: http
+    username: 1b609740-eec2-11ef-8543-f23c93136cb3
+    udp: true
+  - name: 🇺🇸US_6|3.1MB/s
+    password: 1b609740-eec2-11ef-8543-f23c93136cb3
+    port: 5443
+    server: 9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com
+    sni: 9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com
+    tls: true
+    type: http
+    username: 1b609740-eec2-11ef-8543-f23c93136cb3
+    udp: true
+  - name: 🇹🇼TW_1|2.1MB/s
+    password: exaxgqkKkd0TAMrCxeonWg==
+    port: 1443
+    server: twmoon1-cdn-route.couldflare-cdn.com
+    tls: true
+    type: http
+    udp: true
+    username: mrwdfNTD8M79LCukCieldrqZWqs=
+    sni: twmoon1-cdn-route.couldflare-cdn.com
 proxy-groups:
   - name: 🚀 节点选择
     type: select
