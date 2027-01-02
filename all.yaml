@@ -1,191 +1,33 @@
 proxies:
-    - encryption: mlkem768x25519plus.native.0rtt.K8eL5Z_OJxDvZjuhMYqNwVi23FNw-OaR-IeavR5WRhc
-      name: "\U0001F1E9\U0001F1EADE_1|1.3MB/s"
-      network: xhttp
-      port: "443"
-      server: ww.fervian.ir
-      type: vless
-      udp: true
-      uuid: 81dfbb87-8a0a-4e72-b071-c0a30f63bc99
-      xhttp-opts:
-        host: tgju.org
-        mode: auto
-        path: /قیمت-دلار
-      xudp: true
-    - client-fingerprint: chrome
+    - alpn:
+        - http/1.1
+      client-fingerprint: hellochrome_120
       encryption: none
-      name: "\U0001F1E9\U0001F1EADE_2|3.2MB/s"
-      network: xhttp
+      name: "\U0001F1E9\U0001F1EADE_1|1.5MB/s"
+      network: ws
       port: "443"
-      server: 188.72.112.1
-      servername: de-cdn.uprvpnlisa.online
+      server: cdn.id.supercell.com
+      servername: dm7i0711dbuto.cloudfront.net
       tls: true
       type: vless
       udp: true
-      uuid: fb300475-c36e-426c-b099-91c7ca56e7d6
-      xhttp-opts:
-        host: de-cdn.uprvpnlisa.online
-        mode: packet-up
-        path: /api/v4/sync/
-        reuse-settings:
-            c-max-reuse-times: "0"
-            max-concurrency: 16-32
-            max-connections: "0"
-        seq-key: sync_seq
-        seq-placement: cookie
-        session-key: sync_sid
-        session-placement: cookie
-        uplink-data-key: X-Sync-Part
-        uplink-data-placement: header
-        uplink-http-method: GET
-        x-padding-bytes: 100-1000
-        x-padding-header: X-Sync-Token
-        x-padding-key: _st
-        x-padding-method: tokenish
-        x-padding-obfs-mode: true
-        x-padding-placement: queryInHeader
-      xudp: true
-    - name: "\U0001F1E7\U0001F1EABE_1|2.7MB/s"
-      port: 443
-      server: 146.70.123.98
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1E8\U0001F1FFCZ_1|1.1MB/s"
-      port: 443
-      server: 185.216.35.66
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - alpn:
-        - h3
-      auth-str: dongtaiwang.com
-      down: "20"
-      name: "\U0001F1FA\U0001F1F8US_1|1001KB/s"
-      port: 35678
-      server: 204.202.24.21
-      skip-cert-verify: true
-      type: hysteria
-      up: "20"
-      x-toolall-mihomo: true
-    - alpn:
-        - h3
-      auth-str: dongtaiwang.com
-      down: "55"
-      name: "\U0001F1EB\U0001F1F7FR_1|1.4MB/s"
-      port: 24667
-      server: 62.210.70.191
-      skip-cert-verify: true
-      type: hysteria
-      up: "11"
-      x-toolall-mihomo: true
-    - name: "\U0001F1FA\U0001F1F8US_2|1.2MB/s"
-      password: ""
-      port: 443
-      server: 149.88.21.129
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-      username: ""
-      x-toolall-mihomo: true
-    - name: "\U0001F1FA\U0001F1F8US_3|1.8MB/s|K001-260618"
-      password: ""
-      port: 443
-      server: 167.88.60.242
-      skip-cert-verify: true
-      sub_tag: K001-260618
-      tls: true
-      type: http
-      udp: true
-      username: ""
-      x-toolall-mihomo: true
-    - cipher: aes-256-gcm
-      name: "\U0001F1EB\U0001F1F7FR_2|1021KB/s"
-      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-      port: "19999"
-      server: 57.128.117.185
-      type: ss
-      udp: true
-    - alterId: 0
-      cipher: auto
-      name: "\U0001F1F5\U0001F1F9PT_1|1.3MB/s"
-      port: 1270
-      server: 185.222.203.17
-      servername: xmfhlpy.com
-      tls: true
-      type: vmess
-      udp: true
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - client-fingerprint: chrome
-      name: "\U0001F1E8\U0001F1EDCH_1|2.3MB/s"
-      network: ws
-      password: Puj01Rc8UcA9IzcFcYOs8KMOhCz6aX2Q
-      port: "443"
-      server: 104.21.71.115
-      skip-cert-verify: true
-      sni: libredhistoirechinois.nl.eu.org
-      type: trojan
-      udp: true
+      uuid: c77f2931-db22-4823-b9f8-492b2d8b622c
       ws-opts:
         headers:
-            User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/47.0.2526.111 Safari/537.36
-        path: /tjwsLhx0SFASG4l9FERJ1g
-    - client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      name: "\U0001F1F3\U0001F1F4NO_1|2.7MB/s"
-      network: tcp
-      port: "52014"
-      reality-opts:
-        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-        short-id: d4b7e8c1a9f2b3e5
-      server: 84.75.165.25
-      servername: cloudflare.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+            Host: dm7i0711dbuto.cloudfront.net
+            User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/67.0.3396.87 Safari/537.36
+        path: /f245f1863fca206ceacb5895
       xudp: true
+    - name: "\U0001F1FA\U0001F1F8US_1|1.0MB/s"
+      port: 443
+      server: 104.168.83.114
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+      x-toolall-mihomo: true
     - client-fingerprint: chrome
-      encryption: none
-      flow: xtls-rprx-vision
-      name: "\U0001F1F8\U0001F1EASE_1|1.1MB/s"
-      network: tcp
-      port: "52014"
-      reality-opts:
-        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-        short-id: d4b7e8c1a9f2b3e5
-      server: 62.93.166.144
-      servername: cloudflare.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-      xudp: true
-    - alpn:
-        - h2
-      client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1F5\U0001F1F1PL_1|1009KB/s"
-      network: xhttp
-      port: "2053"
-      server: 179.253.95.179
-      servername: streamlive.portal-guard.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: d78cfeb8-5286-4d0e-8fa8-96c0bd173a24
-      xhttp-opts:
-        host: streamlive.portal-guard.com
-        mode: auto
-        path: /assets/stream-7e92c4/
-      xudp: true
-    - client-fingerprint: chrome
-      name: "\U0001F1F5\U0001F1F1PL_2|1.2MB/s"
+      name: "\U0001F1F5\U0001F1F1PL_1|1.0MB/s"
       network: xhttp
       port: "2053"
       server: 179.253.95.172
@@ -199,7 +41,7 @@ proxies:
         mode: auto
         path: /assets/stream-7e92c4/
       xudp: true
-    - name: "\U0001F1FA\U0001F1F8US_4|2.3MB/s"
+    - name: "\U0001F1FA\U0001F1F8US_2|2.7MB/s"
       password: 6286105c-fb6d-11ef-be96-f23c93136cb3
       port: "5443"
       server: 3a34a055-te8ao0-telzv3-4550.fmtdc1.sghuawei.com
@@ -207,157 +49,21 @@ proxies:
       tls: true
       type: http
       username: 6286105c-fb6d-11ef-be96-f23c93136cb3
-    - alpn:
-        - http/1.1
-      client-fingerprint: chrome
+    - client-fingerprint: chrome
       encryption: none
-      name: "\U0001F1F3\U0001F1F1NL_1|1.3MB/s"
-      network: ws
-      port: "2083"
-      server: 153.76.190.31
-      servername: speedtestmark.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: d65fb384-5029-4edf-bdc7-0f5960600e3d
-      ws-opts:
-        headers:
-            Host: ""
-            User-Agent: Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US) AppleWebKit/533.4 (KHTML, like Gecko) Chrome/5.0.375.99 Safari/533.4
-        path: /vless-ws
-      xudp: true
-    - encryption: mlkem768x25519plus.native.0rtt.D14Ko__pI9wsfHgUtWe_pPdOBUNbIMq81c1w1SH2Nw4
-      name: "\U0001F1E9\U0001F1EADE_3|1.2MB/s"
-      network: tcp
-      port: "27208"
-      server: www.fervian.ir
-      type: vless
-      udp: true
-      uuid: 81dfbb87-8a0a-4e72-b071-c0a30f63bc99
-      xudp: true
-    - alpn:
-        - h2
-      client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1F5\U0001F1F1PL_3|1.4MB/s"
+      name: "\U0001F1EA\U0001F1F8ES_1|1.1MB/s"
       network: xhttp
-      port: "2053"
-      server: 179.253.95.188
-      servername: streamlive.portal-guard.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: d78cfeb8-5286-4d0e-8fa8-96c0bd173a24
-      xhttp-opts:
-        host: streamlive.portal-guard.com
-        mode: auto
-        path: /assets/stream-7e92c4/
-      xudp: true
-    - alpn:
-        - h2
-      client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1F5\U0001F1F1PL_4|3.1MB/s"
-      network: xhttp
-      port: "2053"
-      server: 179.253.95.154
-      servername: streamlive.portal-guard.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 786a8581-f9a3-4511-826f-8de315de4e52
-      xhttp-opts:
-        host: streamlive.portal-guard.com
-        mode: auto
-        path: /assets/stream-7e92c4/
-      xudp: true
-    - alpn:
-        - h2
-      client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1F5\U0001F1F1PL_5|1.1MB/s"
-      network: xhttp
-      port: "2053"
-      server: 179.253.95.188
-      servername: streamlive.portal-guard.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 932fc3dd-5fb7-439b-8a2f-22280fdcea86
-      xhttp-opts:
-        host: streamlive.portal-guard.com
-        mode: auto
-        path: /assets/stream-7e92c4/
-      xudp: true
-    - alpn:
-        - h2
-        - http/1.1
-      client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1E9\U0001F1EADE_4|1.4MB/s"
-      network: xhttp
-      port: "443"
-      server: 45.147.159.56
-      servername: mama1a.baklajann.ru
-      tls: true
-      type: vless
-      udp: true
-      uuid: da4b7a34-2382-4d87-a37c-835fb9e4e3db
-      xhttp-opts:
-        host: mama1a.baklajann.ru
-        mode: auto
-        path: /
-        reuse-settings:
-            h-keep-alive-period: 30
-            h-max-request-times: 600-900
-            h-max-reusable-secs: 1800-3000
-            max-connections: "4"
-        sc-max-each-post-bytes: 524288
-      xudp: true
-    - client-fingerprint: firefox
-      encryption: none
-      flow: xtls-rprx-vision
-      name: "\U0001F1F3\U0001F1F1NL_2|2.1MB/s"
-      network: tcp
       port: "443"
       reality-opts:
-        public-key: tmzm3LLGT2PtgDh-mUrJxVSaUKWOHsFLR66U1I8DDEM
-        short-id: 1cc933544e5a3344
-      server: 144.31.172.196
-      servername: grafana.wetkiss.ru
+        public-key: tr6X8GNw07O9IWZDjEMbpAtZADdxINCV4R_cQe2BlGQ
+        short-id: dcbb9788acdda38b
+      server: 82.24.154.171
+      servername: b99f90x.es2.hopnode.icu
       tls: true
       type: vless
       udp: true
-      uuid: 8f3e293d-4462-46c5-b5f4-c263ca889d93
+      uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+      xhttp-opts:
+        mode: auto
+        path: /1ea3c31d6df9
       xudp: true
-    - client-fingerprint: firefox
-      name: "\U0001F1F3\U0001F1F1NL_3|2.1MB/s"
-      network: tcp
-      port: "443"
-      server: 153.70.230.18
-      servername: media11139cff.juivert.ir
-      tls: true
-      type: vless
-      udp: true
-      uuid: ad2a3c5f-689a-437a-beae-768e96757c3f
-      xudp: true
-    - name: "\U0001F1F8\U0001F1EASE_2|1.3MB/s"
-      password: ""
-      port: "9443"
-      server: 146.70.242.146
-      skip-cert-verify: true
-      tls: true
-      type: http
-      username: ""
-    - down: ""
-      fingerprint: ""
-      name: "\U0001F1EF\U0001F1F5JP_1|2.2MB/s"
-      obfs: salamander
-      obfs-password: 9mckbgfr60oe8ff5
-      password: q2gz76wp7x967wzh
-      port: "49307"
-      server: 13.159.19.63
-      skip-cert-verify: false
-      sni: 3x-iu.huanghaha.ccwu.cc
-      type: hysteria2
-      up: ""
