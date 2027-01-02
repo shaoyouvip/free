@@ -1,95 +1,48 @@
 proxies:
-  - name: 🇳🇱NL_1|1.2MB/s
-    password: ""
-    port: 443
-    server: 149.36.51.129
+  - auth: 62850eab-7d07-4bba-a589-59a2007d67c9
+    name: 🇳🇱NL_1|2.3MB/s
+    password: 62850eab-7d07-4bba-a589-59a2007d67c9
+    port: 8443
+    server: 141.0.187.113
     skip-cert-verify: true
-    tls: true
-    type: http
+    sni: speedtestmark.com
+    type: hysteria2
     udp: true
-    username: ""
-    x-toolall-mihomo: true
-  - name: 🇺🇸US_1|1010KB/s|K001-260618
-    password: ""
-    port: 443
-    server: 167.88.60.242
-    skip-cert-verify: true
-    sub_tag: K001-260618
-    tls: true
-    type: http
-    udp: true
-    username: ""
-    x-toolall-mihomo: true
-  - client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    name: 🇨🇭CH_1|2.0MB/s
-    network: tcp
-    port: 52014
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: "d4b7e8c1a9f2b3e5"
-    server: 178.83.209.142
-    tls: true
-    type: vless
-    udp: true
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    xudp: true
-    packet-encoding: xudp
-    servername: cloudflare.com
   - alpn:
       - h2
+      - http/1.1
     client-fingerprint: chrome
-    encryption: none
-    name: 🇵🇱PL_1|1.4MB/s
+    name: 🇯🇵JP_1|5.3MB/s
     network: xhttp
-    port: 2053
-    server: 179.253.95.179
+    port: 443
+    server: 13.159.19.63
     tls: true
     type: vless
     udp: true
-    uuid: d78cfeb8-5286-4d0e-8fa8-96c0bd173a24
+    uuid: 260ba68f-e387-4675-95ae-4d03869763cd
     xhttp-opts:
-      host: streamlive.portal-guard.com
+      host: 3x-iu.huanghaha.ccwu.cc
       mode: auto
-      path: /assets/stream-7e92c4/
-    xudp: true
-    packet-encoding: xudp
-    servername: streamlive.portal-guard.com
-  - name: 🇺🇸US_2|3.1MB/s
-    password: 6286105c-fb6d-11ef-be96-f23c93136cb3
-    port: 5443
-    server: 3a34a055-te8ao0-telzv3-4550.fmtdc1.sghuawei.com
+      path: /xhttp
+    servername: 3x-iu.huanghaha.ccwu.cc
+  - name: 🇯🇵JP_2|1.0MB/s
+    password: d97d007d55ba3d5ce8184c626c036550
+    port: 8444
+    server: 168.110.45.7
+    skip-cert-verify: true
+    sni: www.bing.com
+    type: anytls
+    udp: true
+  - name: 🇬🇷GR_1|1.4MB/s
+    password: ""
+    port: 443
+    server: 149.22.85.78
     skip-cert-verify: true
     tls: true
     type: http
-    username: 6286105c-fb6d-11ef-be96-f23c93136cb3
     udp: true
-    sni: 3a34a055-te8ao0-telzv3-4550.fmtdc1.sghuawei.com
-  - client-fingerprint: chrome
-    flow: xtls-rprx-vision
-    name: 🇯🇵JP_1|2.0MB/s
-    network: tcp
-    port: 443
-    reality-opts:
-      public-key: QMcP5Hzu_two9Hs4gfozn0uB-JugKQnEyrJ_iQD1GFU
-      short-id: "e66de2a1721ef7a5"
-    server: 54.150.156.5
-    tls: true
-    type: vless
-    udp: true
-    uuid: bcb0dae5-c1b5-4b81-b703-71ea3566ba9e
-    xudp: true
-    packet-encoding: xudp
-    servername: www.microsoft.com
-  - name: 🇹🇼TW_1|1.8MB/s
-    password: exaxgqkKkd0TAMrCxeonWg==
-    port: 1443
-    server: twmoon1-cdn-route.couldflare-cdn.com
-    tls: true
-    type: http
-    udp: true
-    username: mrwdfNTD8M79LCukCieldrqZWqs=
-    sni: twmoon1-cdn-route.couldflare-cdn.com
+    username: ""
+    x-toolall-mihomo: true
 proxy-groups:
   - name: 🚀 节点选择
     type: select
